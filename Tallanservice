@@ -1,0 +1,489 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Telesom Services Demo</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f4f7fb;
+  color: #17324d;
+}
+
+header {
+  background: #0875ce;
+  color: white;
+  padding: 22px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 23px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #bde5ff;
+}
+
+.menu {
+  font-size: 25px;
+  cursor: pointer;
+}
+
+.hero {
+  background: linear-gradient(135deg,#0875ce,#063d78);
+  color: white;
+  padding: 45px 22px;
+  border-radius: 0 0 25px 25px;
+}
+
+.hero h1 {
+  font-size: 32px;
+  margin-bottom: 15px;
+  line-height: 1.3;
+}
+
+.hero p {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #e2f2ff;
+}
+
+.hero button {
+  margin-top: 22px;
+  padding: 13px 22px;
+  background: white;
+  color: #0875ce;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.container {
+  padding: 25px 17px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.section-title {
+  font-size: 22px;
+  margin-bottom: 18px;
+}
+
+.search {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #dce5ed;
+  border-radius: 10px;
+  margin-bottom: 25px;
+  outline: none;
+  font-size: 14px;
+}
+
+.services {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 14px;
+}
+
+.card {
+  background: white;
+  padding: 21px 13px;
+  border-radius: 14px;
+  box-shadow: 0 3px 12px #0000000c;
+  cursor: pointer;
+  border: 1px solid #edf1f5;
+  transition: .2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  border-color: #0875ce;
+}
+
+.icon {
+  font-size: 32px;
+  margin-bottom: 13px;
+}
+
+.card h3 {
+  font-size: 15px;
+  margin-bottom: 8px;
+}
+
+.card p {
+  font-size: 12px;
+  color: #7b8997;
+  line-height: 1.5;
+}
+
+.bundles {
+  margin-top: 35px;
+}
+
+.bundle {
+  background: white;
+  padding: 20px;
+  margin-bottom: 13px;
+  border-radius: 13px;
+  border: 1px solid #e8edf3;
+}
+
+.bundle h3 {
+  margin-bottom: 8px;
+  color: #0875ce;
+}
+
+.bundle p {
+  color: #788796;
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+.price {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.bundle button {
+  display: block;
+  width: 100%;
+  margin-top: 14px;
+  padding: 12px;
+  background: #0875ce;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+}
+
+.support {
+  background: #0b3155;
+  color: white;
+  padding: 30px 20px;
+  margin-top: 35px;
+  border-radius: 15px;
+}
+
+.support h2 {
+  margin-bottom: 12px;
+}
+
+.support p {
+  font-size: 13px;
+  line-height: 1.7;
+  color: #d2e2f0;
+}
+
+.support a {
+  display: inline-block;
+  color: #9dd5ff;
+  margin-top: 15px;
+}
+
+footer {
+  text-align: center;
+  padding: 25px 15px;
+  font-size: 12px;
+  color: #82909e;
+}
+
+.notice {
+  background: #fff3d9;
+  color: #805b14;
+  text-align: center;
+  padding: 10px;
+  font-size: 11px;
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: #0009;
+  z-index: 10;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.modal-content {
+  background: white;
+  padding: 28px;
+  border-radius: 15px;
+  max-width: 400px;
+  width: 100%;
+  text-align: center;
+}
+
+.modal-content h2 {
+  color: #0875ce;
+  margin-bottom: 12px;
+}
+
+.modal-content p {
+  line-height: 1.6;
+  font-size: 14px;
+  color: #68798a;
+}
+
+.close {
+  margin-top: 20px;
+  background: #0875ce;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+@media(min-width:700px) {
+  .hero {
+    padding: 75px 10%;
+  }
+
+  .hero h1 {
+    font-size: 48px;
+  }
+
+  .services {
+    grid-template-columns: repeat(3,1fr);
+  }
+
+  .bundle-list {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 15px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="notice">
+  DEMO WEBSITE — No real payments or transactions
+</div>
+
+<header>
+  <div class="logo">TELESOM<span>.</span></div>
+  <div class="menu" onclick="showMenu()">☰</div>
+</header>
+
+<section class="hero" id="home">
+  <h1>Welcome to<br>Telesom Services</h1>
+  <p>
+    Your digital service portal.
+    Explore internet, voice, ZAAD and
+    other service information in one place.
+  </p>
+  <button onclick="goServices()">
+    Explore Services →
+  </button>
+</section>
+
+<div class="container">
+
+  <h2 class="section-title" id="serviceTitle">
+    Our Services
+  </h2>
+
+  <input
+    class="search"
+    type="search"
+    id="search"
+    placeholder="Search services..."
+    oninput="searchServices()"
+  >
+
+  <div class="services" id="services">
+
+    <div class="card" data-name="zaad services"
+      onclick="openService('ZAAD Services')">
+      <div class="icon">💳</div>
+      <h3>ZAAD Services</h3>
+      <p>Explore mobile money service information.</p>
+    </div>
+
+    <div class="card" data-name="internet data"
+      onclick="openService('Internet Services')">
+      <div class="icon">🌐</div>
+      <h3>Internet</h3>
+      <p>Explore sample internet packages.</p>
+    </div>
+
+    <div class="card" data-name="voice calls"
+      onclick="openService('Voice Bundles')">
+      <div class="icon">📞</div>
+      <h3>Voice Bundles</h3>
+      <p>Explore sample calling packages.</p>
+    </div>
+
+    <div class="card" data-name="sms messages"
+      onclick="openService('SMS Services')">
+      <div class="icon">✉️</div>
+      <h3>SMS Services</h3>
+      <p>Explore messaging information.</p>
+    </div>
+
+    <div class="card" data-name="support help"
+      onclick="openService('Customer Support')">
+      <div class="icon">🎧</div>
+      <h3>Customer Support</h3>
+      <p>Get general support information.</p>
+    </div>
+
+    <div class="card" data-name="account information"
+      onclick="openService('Account Information')">
+      <div class="icon">👤</div>
+      <h3>My Account</h3>
+      <p>Preview account information features.</p>
+    </div>
+
+  </div>
+
+  <section class="bundles" id="bundles">
+    <h2 class="section-title">Sample Packages</h2>
+
+    <div class="bundle-list">
+
+      <div class="bundle">
+        <h3>Daily Data</h3>
+        <p>Example internet package.</p>
+        <div class="price">$0.50</div>
+        <button onclick="demoMessage()">View Details</button>
+      </div>
+
+      <div class="bundle">
+        <h3>Weekly Data</h3>
+        <p>Example weekly package.</p>
+        <div class="price">$2.00</div>
+        <button onclick="demoMessage()">View Details</button>
+      </div>
+
+      <div class="bundle">
+        <h3>Monthly Data</h3>
+        <p>Example monthly package.</p>
+        <div class="price">$5.00</div>
+        <button onclick="demoMessage()">View Details</button>
+      </div>
+
+    </div>
+    <p style="font-size:11px;color:#8794a0;margin-top:12px">
+      All prices and packages above are fictional demo examples.
+    </p>
+  </section>
+
+  <section class="support" id="support">
+    <h2>Need Help?</h2>
+    <p>
+      Thank you for visiting our demonstration website.
+      For actual Telesom services, please use official channels.
+    </p>
+    <a href="https://www.telesom.com/"
+       target="_blank" rel="noopener">
+       Official Telesom Website →
+    </a>
+  </section>
+
+</div>
+
+<footer>
+  <h3>TELESOM SERVICES DEMO</h3>
+  <p style="margin-top:10px">
+    Independent demonstration project.
+    Not an official Telesom website.
+  </p>
+  <p style="margin-top:10px">
+    © <span id="year"></span> Demo Portal
+  </p>
+</footer>
+
+<div class="modal" id="modal">
+  <div class="modal-content">
+    <h2 id="modalTitle">Service</h2>
+    <p id="modalText"></p>
+    <button class="close" onclick="closeModal()">
+      Close
+    </button>
+  </div>
+</div>
+
+<script>
+
+function openService(name) {
+  document.getElementById("modalTitle").innerText = name;
+
+  document.getElementById("modalText").innerText =
+    "Welcome to " + name +
+    ". This is a demonstration only. No real account access, payment or activation is available.";
+
+  document.getElementById("modal").style.display = "flex";
+}
+
+function closeModal() {
+  document.getElementById("modal").style.display = "none";
+}
+
+function demoMessage() {
+  alert("This is a demo package. Real activation is not available.");
+}
+
+function goServices() {
+  document.getElementById("serviceTitle").scrollIntoView({
+    behavior: "smooth"
+  });
+}
+
+function showMenu() {
+  let choice = prompt(
+    "Type a section:\n1. Services\n2. Bundles\n3. Support"
+  );
+
+  if (choice === "1") {
+    goServices();
+  } else if (choice === "2") {
+    document.getElementById("bundles").scrollIntoView({
+      behavior: "smooth"
+    });
+  } else if (choice === "3") {
+    document.getElementById("support").scrollIntoView({
+      behavior: "smooth"
+    });
+  }
+}
+
+function searchServices() {
+  let value = document.getElementById("search")
+    .value.toLowerCase();
+
+  let cards = document.querySelectorAll(".card");
+
+  cards.forEach(function(card) {
+    let name = card.getAttribute("data-name");
+
+    card.style.display =
+      name.includes(value) ? "block" : "none";
+  });
+}
+
+document.getElementById("year").innerText =
+  new Date().getFullYear();
+
+</script>
+
+</body>
+</html>
