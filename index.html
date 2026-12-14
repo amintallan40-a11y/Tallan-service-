@@ -1,489 +1,624 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="so">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Telesom Services Demo</title>
+<meta name="description" content="ZAAD Services Demo - Adeegyo casri ah oo fudud.">
+<title>ZAAD Services | Digital Services</title>
 
 <style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  font-family: Arial, sans-serif;
+:root {
+  --green:#078b52;
+  --dark:#075b39;
+  --light:#eaf8f1;
+  --text:#18352a;
+  --muted:#718078;
+  --white:#fff;
+  --shadow:0 12px 35px rgba(0,70,40,.09);
 }
-
-body {
-  background: #f4f7fb;
-  color: #17324d;
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:Arial,Helvetica,sans-serif;
+  background:#f6faf8;
+  color:var(--text);
+  line-height:1.6;
 }
-
-header {
-  background: #0875ce;
-  color: white;
-  padding: 22px 18px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
+button,input,select{font:inherit}
+button{cursor:pointer}
+header{
+  background:#fff;
+  position:sticky;
+  top:0;
+  z-index:10;
+  box-shadow:0 2px 15px rgba(0,0,0,.05);
 }
-
-.logo {
-  font-size: 23px;
-  font-weight: bold;
+.nav{
+  max-width:1180px;
+  margin:auto;
+  padding:16px 22px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
 }
-
-.logo span {
-  color: #bde5ff;
+.logo{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  color:var(--green);
+  font-size:25px;
+  font-weight:900;
 }
-
-.menu {
-  font-size: 25px;
-  cursor: pointer;
+.logo-icon{
+  width:42px;height:42px;
+  background:var(--green);
+  color:white;
+  display:grid;
+  place-items:center;
+  border-radius:13px;
+  font-size:23px;
 }
-
-.hero {
-  background: linear-gradient(135deg,#0875ce,#063d78);
-  color: white;
-  padding: 45px 22px;
-  border-radius: 0 0 25px 25px;
+nav{display:flex;gap:24px;align-items:center}
+nav a{
+  color:#52645b;
+  text-decoration:none;
+  font-size:14px;
+  font-weight:700;
 }
-
-.hero h1 {
-  font-size: 32px;
-  margin-bottom: 15px;
-  line-height: 1.3;
+nav a:hover{color:var(--green)}
+.lang{
+  border:1px solid #dce9e1;
+  padding:9px 12px;
+  border-radius:9px;
+  color:var(--dark);
+  background:white;
 }
-
-.hero p {
-  font-size: 14px;
-  line-height: 1.7;
-  color: #e2f2ff;
+.hero{
+  max-width:1180px;
+  margin:35px auto;
+  padding:0 22px;
 }
-
-.hero button {
-  margin-top: 22px;
-  padding: 13px 22px;
-  background: white;
-  color: #0875ce;
-  border: none;
-  border-radius: 8px;
-  font-weight: bold;
-  cursor: pointer;
+.hero-box{
+  background:linear-gradient(120deg,#075b39,#079b5b);
+  color:white;
+  border-radius:25px;
+  padding:65px 55px;
+  display:grid;
+  grid-template-columns:1.4fr 1fr;
+  align-items:center;
+  gap:30px;
+  overflow:hidden;
+  position:relative;
 }
-
-.container {
-  padding: 25px 17px;
-  max-width: 1000px;
-  margin: auto;
+.eyebrow{
+  color:#c6f5dc;
+  font-size:13px;
+  font-weight:bold;
+  letter-spacing:2px;
+  text-transform:uppercase;
 }
-
-.section-title {
-  font-size: 22px;
-  margin-bottom: 18px;
+.hero h1{
+  font-size:clamp(35px,5vw,58px);
+  line-height:1.12;
+  margin:16px 0;
 }
-
-.search {
-  width: 100%;
-  padding: 14px;
-  border: 1px solid #dce5ed;
-  border-radius: 10px;
-  margin-bottom: 25px;
-  outline: none;
-  font-size: 14px;
+.hero p{color:#e0f5e9;max-width:530px}
+.hero-actions{display:flex;gap:12px;margin-top:27px;flex-wrap:wrap}
+.btn{
+  display:inline-block;
+  border:0;
+  border-radius:10px;
+  padding:13px 20px;
+  font-weight:bold;
+  text-decoration:none;
 }
-
-.services {
-  display: grid;
-  grid-template-columns: repeat(2,1fr);
-  gap: 14px;
+.btn-white{background:white;color:var(--dark)}
+.btn-outline{border:1px solid #bdebd1;color:white;background:transparent}
+.hero-art{
+  justify-self:center;
+  width:210px;height:210px;
+  border:1px solid rgba(255,255,255,.3);
+  border-radius:50%;
+  display:grid;place-items:center;
+  background:rgba(255,255,255,.1);
+  font-size:100px;
 }
-
-.card {
-  background: white;
-  padding: 21px 13px;
-  border-radius: 14px;
-  box-shadow: 0 3px 12px #0000000c;
-  cursor: pointer;
-  border: 1px solid #edf1f5;
-  transition: .2s;
+.section{
+  max-width:1180px;
+  margin:65px auto;
+  padding:0 22px;
 }
-
-.card:hover {
-  transform: translateY(-4px);
-  border-color: #0875ce;
+.section-heading{
+  display:flex;
+  justify-content:space-between;
+  align-items:end;
+  gap:15px;
+  margin-bottom:25px;
 }
-
-.icon {
-  font-size: 32px;
-  margin-bottom: 13px;
+.section-heading h2{font-size:29px}
+.section-heading p{color:var(--muted);font-size:14px}
+.search{
+  width:100%;
+  max-width:350px;
+  padding:13px 15px;
+  border:1px solid #dce9e1;
+  border-radius:10px;
+  outline:none;
+  background:white;
 }
-
-.card h3 {
-  font-size: 15px;
-  margin-bottom: 8px;
+.search:focus,.field input:focus{
+  border-color:var(--green);
+  box-shadow:0 0 0 3px #078b5218;
 }
-
-.card p {
-  font-size: 12px;
-  color: #7b8997;
-  line-height: 1.5;
+.services{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:18px;
 }
-
-.bundles {
-  margin-top: 35px;
+.service{
+  background:white;
+  border:1px solid #edf2ef;
+  padding:23px;
+  border-radius:17px;
+  box-shadow:var(--shadow);
+  transition:.2s;
 }
-
-.bundle {
-  background: white;
-  padding: 20px;
-  margin-bottom: 13px;
-  border-radius: 13px;
-  border: 1px solid #e8edf3;
+.service:hover{transform:translateY(-5px);border-color:#b6e5cc}
+.service-icon{
+  width:52px;height:52px;
+  display:grid;place-items:center;
+  background:var(--light);
+  border-radius:14px;
+  font-size:25px;
+  margin-bottom:16px;
 }
-
-.bundle h3 {
-  margin-bottom: 8px;
-  color: #0875ce;
+.service h3{font-size:17px;margin-bottom:6px}
+.service p{font-size:13px;color:var(--muted);min-height:40px}
+.service button{
+  margin-top:15px;
+  border:0;background:transparent;
+  color:var(--green);font-weight:bold;
 }
-
-.bundle p {
-  color: #788796;
-  font-size: 13px;
-  margin-bottom: 12px;
+.transfer-area{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:25px;
+  align-items:center;
 }
-
-.price {
-  font-size: 20px;
-  font-weight: bold;
+.transfer-info{
+  background:var(--light);
+  padding:35px;
+  border-radius:20px;
 }
-
-.bundle button {
-  display: block;
-  width: 100%;
-  margin-top: 14px;
-  padding: 12px;
-  background: #0875ce;
-  border: none;
-  border-radius: 8px;
-  color: white;
-  cursor: pointer;
+.transfer-info h2{font-size:30px;margin:12px 0}
+.transfer-info p{color:#61766b}
+.transfer-card{
+  background:white;
+  padding:30px;
+  border-radius:20px;
+  box-shadow:var(--shadow);
 }
-
-.support {
-  background: #0b3155;
-  color: white;
-  padding: 30px 20px;
-  margin-top: 35px;
-  border-radius: 15px;
+.transfer-card h3{font-size:22px;margin-bottom:5px}
+.transfer-card>p{font-size:13px;color:var(--muted);margin-bottom:20px}
+.field{margin:15px 0}
+.field label{display:block;font-weight:bold;font-size:13px;margin-bottom:7px}
+.field input{
+  width:100%;
+  border:1px solid #dce9e1;
+  padding:13px;
+  border-radius:9px;
+  outline:none;
 }
-
-.support h2 {
-  margin-bottom: 12px;
+.submit{
+  width:100%;
+  border:0;
+  background:var(--green);
+  color:white;
+  padding:14px;
+  border-radius:10px;
+  font-weight:bold;
+  margin-top:10px;
 }
-
-.support p {
-  font-size: 13px;
-  line-height: 1.7;
-  color: #d2e2f0;
+.submit:hover{background:var(--dark)}
+.notice{
+  margin-top:15px;
+  padding:12px;
+  background:#fff8e8;
+  color:#806022;
+  border-radius:9px;
+  font-size:12px;
 }
-
-.support a {
-  display: inline-block;
-  color: #9dd5ff;
-  margin-top: 15px;
+.features{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:15px;
 }
-
-footer {
-  text-align: center;
-  padding: 25px 15px;
-  font-size: 12px;
-  color: #82909e;
+.feature{
+  text-align:center;
+  background:white;
+  padding:22px 12px;
+  border-radius:15px;
 }
-
-.notice {
-  background: #fff3d9;
-  color: #805b14;
-  text-align: center;
-  padding: 10px;
-  font-size: 11px;
+.feature span{font-size:27px}
+.feature h3{font-size:15px;margin-top:9px}
+.feature p{font-size:12px;color:var(--muted)}
+footer{
+  margin-top:70px;
+  background:#073f2a;
+  color:white;
+  padding:40px 22px 20px;
 }
-
-.modal {
-  display: none;
-  position: fixed;
-  inset: 0;
-  background: #0009;
-  z-index: 10;
-  justify-content: center;
-  align-items: center;
-  padding: 20px;
+.footer-inner{
+  max-width:1180px;
+  margin:auto;
+  display:flex;
+  justify-content:space-between;
+  gap:25px;
+  flex-wrap:wrap;
 }
-
-.modal-content {
-  background: white;
-  padding: 28px;
-  border-radius: 15px;
-  max-width: 400px;
-  width: 100%;
-  text-align: center;
+footer p{color:#c4ddcf;font-size:13px}
+.footer-bottom{
+  max-width:1180px;margin:25px auto 0;
+  padding-top:18px;
+  border-top:1px solid #ffffff25;
+  color:#c4ddcf;font-size:12px;
 }
-
-.modal-content h2 {
-  color: #0875ce;
-  margin-bottom: 12px;
+.empty{display:none;color:var(--muted);padding:20px}
+.toast{
+  display:none;
+  margin-top:14px;
+  padding:12px;
+  border-radius:9px;
+  background:#eaf8f1;
+  color:#075b39;
+  font-size:13px;
 }
-
-.modal-content p {
-  line-height: 1.6;
-  font-size: 14px;
-  color: #68798a;
+[dir="rtl"]{text-align:right}
+@media(max-width:800px){
+  nav{display:none}
+  .hero-box{grid-template-columns:1fr;padding:40px 25px}
+  .hero-art{display:none}
+  .services{grid-template-columns:repeat(2,1fr)}
+  .transfer-area{grid-template-columns:1fr}
+  .features{grid-template-columns:repeat(2,1fr)}
 }
-
-.close {
-  margin-top: 20px;
-  background: #0875ce;
-  color: white;
-  border: none;
-  padding: 12px 25px;
-  border-radius: 8px;
-  cursor: pointer;
-}
-
-@media(min-width:700px) {
-  .hero {
-    padding: 75px 10%;
-  }
-
-  .hero h1 {
-    font-size: 48px;
-  }
-
-  .services {
-    grid-template-columns: repeat(3,1fr);
-  }
-
-  .bundle-list {
-    display: grid;
-    grid-template-columns: repeat(3,1fr);
-    gap: 15px;
-  }
+@media(max-width:480px){
+  .services{grid-template-columns:1fr}
+  .section-heading{align-items:stretch;flex-direction:column}
+  .search{max-width:none}
+  .hero{margin-top:20px}
+  .hero-box{border-radius:17px}
+  .section{margin:45px auto}
 }
 </style>
 </head>
 
 <body>
-
-<div class="notice">
-  DEMO WEBSITE — No real payments or transactions
-</div>
-
 <header>
-  <div class="logo">TELESOM<span>.</span></div>
-  <div class="menu" onclick="showMenu()">☰</div>
+  <div class="nav">
+    <div class="logo">
+      <div class="logo-icon">Z</div>
+      <span>ZAAD <small style="font-size:12px;color:#718078">SERVICES</small></span>
+    </div>
+    <nav>
+      <a href="#home" data-i="home">Home</a>
+      <a href="#services" data-i="services">Services</a>
+      <a href="#about" data-i="about">About</a>
+      <a href="#contact" data-i="contact">Contact</a>
+    </nav>
+    <select class="lang" id="language" aria-label="Choose language">
+      <option value="so">SO</option>
+      <option value="en">EN</option>
+      <option value="ar">AR</option>
+    </select>
+  </div>
 </header>
 
+<main>
 <section class="hero" id="home">
-  <h1>Welcome to<br>Telesom Services</h1>
-  <p>
-    Your digital service portal.
-    Explore internet, voice, ZAAD and
-    other service information in one place.
-  </p>
-  <button onclick="goServices()">
-    Explore Services →
-  </button>
+  <div class="hero-box">
+    <div>
+      <div class="eyebrow" data-i="welcome">Digital services platform</div>
+      <h1 data-i="headline">Adeegyo fudud. Nolol sahlan.</h1>
+      <p data-i="intro">Ku baro adeegyada ZAAD hal meel, si fudud oo habaysan.</p>
+      <div class="hero-actions">
+        <a class="btn btn-white" href="#services" data-i="explore">Baadh adeegyada</a>
+        <a class="btn btn-outline" href="#transfer" data-i="send">Lacag dirid</a>
+      </div>
+    </div>
+    <div class="hero-art">◈</div>
+  </div>
 </section>
 
-<div class="container">
-
-  <h2 class="section-title" id="serviceTitle">
-    Our Services
-  </h2>
-
-  <input
-    class="search"
-    type="search"
-    id="search"
-    placeholder="Search services..."
-    oninput="searchServices()"
-  >
-
-  <div class="services" id="services">
-
-    <div class="card" data-name="zaad services"
-      onclick="openService('ZAAD Services')">
-      <div class="icon">💳</div>
-      <h3>ZAAD Services</h3>
-      <p>Explore mobile money service information.</p>
+<section class="section" id="services">
+  <div class="section-heading">
+    <div>
+      <h2 data-i="ourservices">Adeegyadeenna</h2>
+      <p data-i="serviceintro">Dooro adeegga aad rabto inaad wax ka ogaato.</p>
     </div>
-
-    <div class="card" data-name="internet data"
-      onclick="openService('Internet Services')">
-      <div class="icon">🌐</div>
-      <h3>Internet</h3>
-      <p>Explore sample internet packages.</p>
-    </div>
-
-    <div class="card" data-name="voice calls"
-      onclick="openService('Voice Bundles')">
-      <div class="icon">📞</div>
-      <h3>Voice Bundles</h3>
-      <p>Explore sample calling packages.</p>
-    </div>
-
-    <div class="card" data-name="sms messages"
-      onclick="openService('SMS Services')">
-      <div class="icon">✉️</div>
-      <h3>SMS Services</h3>
-      <p>Explore messaging information.</p>
-    </div>
-
-    <div class="card" data-name="support help"
-      onclick="openService('Customer Support')">
-      <div class="icon">🎧</div>
-      <h3>Customer Support</h3>
-      <p>Get general support information.</p>
-    </div>
-
-    <div class="card" data-name="account information"
-      onclick="openService('Account Information')">
-      <div class="icon">👤</div>
-      <h3>My Account</h3>
-      <p>Preview account information features.</p>
-    </div>
-
+    <input class="search" id="search" placeholder="Raadi adeeg..." data-i-placeholder="search">
   </div>
 
-  <section class="bundles" id="bundles">
-    <h2 class="section-title">Sample Packages</h2>
+  <div class="services" id="serviceGrid">
+    <article class="service" data-name="itus haraaga balance">
+      <div class="service-icon">💳</div>
+      <h3 data-i="balance">Itus Haraaga</h3>
+      <p data-i="balanceDesc">Baro sida loo hubiyo haraaga akoonkaaga.</p>
+      <button onclick="showInfo('balance')" data-i="details">Faahfaahin →</button>
+    </article>
 
-    <div class="bundle-list">
+    <article class="service" data-name="lacag dirid send money transfer">
+      <div class="service-icon">📲</div>
+      <h3 data-i="transfer">Lacag Dirid</h3>
+      <p data-i="transferDesc">Macluumaad ku saabsan dirista lacagta.</p>
+      <button onclick="goTransfer()" data-i="details">Faahfaahin →</button>
+    </article>
 
-      <div class="bundle">
-        <h3>Daily Data</h3>
-        <p>Example internet package.</p>
-        <div class="price">$0.50</div>
-        <button onclick="demoMessage()">View Details</button>
-      </div>
+    <article class="service" data-name="lacag la bixid withdraw">
+      <div class="service-icon">🏧</div>
+      <h3 data-i="withdraw">Lacag La Bixid</h3>
+      <p data-i="withdrawDesc">Baro adeegga lacag la bixidda.</p>
+      <button onclick="showInfo('withdraw')" data-i="details">Faahfaahin →</button>
+    </article>
 
-      <div class="bundle">
-        <h3>Weekly Data</h3>
-        <p>Example weekly package.</p>
-        <div class="price">$2.00</div>
-        <button onclick="demoMessage()">View Details</button>
-      </div>
+    <article class="service" data-name="lacag la dhigid deposit">
+      <div class="service-icon">💰</div>
+      <h3 data-i="deposit">Lacag La Dhigid</h3>
+      <p data-i="depositDesc">Macluumaad ku saabsan lacag dhigashada.</p>
+      <button onclick="showInfo('deposit')" data-i="details">Faahfaahin →</button>
+    </article>
 
-      <div class="bundle">
-        <h3>Monthly Data</h3>
-        <p>Example monthly package.</p>
-        <div class="price">$5.00</div>
-        <button onclick="demoMessage()">View Details</button>
-      </div>
+    <article class="service" data-name="ku iibso purchase buy">
+      <div class="service-icon">🛍️</div>
+      <h3 data-i="buy">Ku Iibso</h3>
+      <p data-i="buyDesc">Baro adeegga wax ku iibsiga.</p>
+      <button onclick="showInfo('buy')" data-i="details">Faahfaahin →</button>
+    </article>
 
+    <article class="service" data-name="itus dhaqdhaqaaq history">
+      <div class="service-icon">📊</div>
+      <h3 data-i="history">Itus Dhaqdhaqaaq</h3>
+      <p data-i="historyDesc">Macluumaad ku saabsan dhaqdhaqaaqa akoonka.</p>
+      <button onclick="showInfo('history')" data-i="details">Faahfaahin →</button>
+    </article>
+
+    <article class="service" data-name="e-voucher voucher">
+      <div class="service-icon">🎟️</div>
+      <h3>E-Voucher</h3>
+      <p data-i="voucherDesc">Baro adeegga E-Voucher.</p>
+      <button onclick="showInfo('voucher')" data-i="details">Faahfaahin →</button>
+    </article>
+
+    <article class="service" data-name="maareyn guud management">
+      <div class="service-icon">⚙️</div>
+      <h3 data-i="manage">Maareyn Guud</h3>
+      <p data-i="manageDesc">Macluumaadka maamulka adeegyada.</p>
+      <button onclick="showInfo('manage')" data-i="details">Faahfaahin →</button>
+    </article>
+
+    <article class="service" data-name="ka bax exit">
+      <div class="service-icon">↪️</div>
+      <h3 data-i="exit">Ka Bax</h3>
+      <p data-i="exitDesc">Macluumaad ku saabsan ka bixidda adeegga.</p>
+      <button onclick="showInfo('exit')" data-i="details">Faahfaahin →</button>
+    </article>
+  </div>
+  <p class="empty" id="empty" data-i="noresults">Wax adeeg ah lama helin.</p>
+</section>
+
+<section class="section" id="transfer">
+  <div class="transfer-area">
+    <div class="transfer-info">
+      <div class="eyebrow" style="color:#078b52" data-i="simple">Simple and convenient</div>
+      <h2 data-i="transferTitle">Lacag dirid demo</h2>
+      <p data-i="transferText">Tijaabi muuqaalka foomka lacag dirista. Tani waa tusaale waxbarasho oo keliya, mana fulinayso lacag diris dhab ah.</p>
     </div>
-    <p style="font-size:11px;color:#8794a0;margin-top:12px">
-      All prices and packages above are fictional demo examples.
-    </p>
-  </section>
 
-  <section class="support" id="support">
-    <h2>Need Help?</h2>
-    <p>
-      Thank you for visiting our demonstration website.
-      For actual Telesom services, please use official channels.
-    </p>
-    <a href="https://www.telesom.com/"
-       target="_blank" rel="noopener">
-       Official Telesom Website →
-    </a>
-  </section>
+    <form class="transfer-card" id="transferForm">
+      <h3 data-i="formTitle">Send Money</h3>
+      <p data-i="formSub">Demo form — no real transaction.</p>
+      <div class="field">
+        <label for="phone" data-i="phone">Lambarka qaataha</label>
+        <input id="phone" type="tel" placeholder="Tusaale: 63XXXXXXX" required>
+      </div>
+      <div class="field">
+        <label for="amount" data-i="amount">Lacagta</label>
+        <input id="amount" type="number" min="1" placeholder="Tusaale: 10" required>
+      </div>
+      <button class="submit" type="submit" data-i="demoButton">Tijaabi Demo</button>
+      <div class="notice" data-i="warning">Demo keliya: lacag dhab ah lama dirayo. Ha gelin PIN ama OTP.</div>
+      <div class="toast" id="toast" role="status"></div>
+    </form>
+  </div>
+</section>
 
-</div>
+<section class="section" id="about">
+  <div class="section-heading">
+    <div>
+      <h2 data-i="why">Maxaad ka helaysaa?</h2>
+      <p data-i="whyText">Naqshad fudud oo adeegyada kuu habaynaysa.</p>
+    </div>
+  </div>
+  <div class="features">
+    <div class="feature"><span>🔒</span><h3 data-i="secure">Ammaan</h3><p data-i="secureDesc">Badbaadada xogtaada mudnaan sii.</p></div>
+    <div class="feature"><span>⚡</span><h3 data-i="fast">Degdeg</h3><p data-i="fastDesc">Hel adeegyada si sahlan.</p></div>
+    <div class="feature"><span>🌍</span><h3 data-i="access">La heli karo</h3><p data-i="accessDesc">Luqado kala duwan.</p></div>
+    <div class="feature"><span>📱</span><h3 data-i="mobile">Mobile Friendly</h3><p data-i="mobileDesc">Telefoon iyo computer.</p></div>
+  </div>
+</section>
+</main>
 
-<footer>
-  <h3>TELESOM SERVICES DEMO</h3>
-  <p style="margin-top:10px">
-    Independent demonstration project.
-    Not an official Telesom website.
-  </p>
-  <p style="margin-top:10px">
-    © <span id="year"></span> Demo Portal
-  </p>
+<footer id="contact">
+  <div class="footer-inner">
+    <div>
+      <div class="logo" style="color:white">ZAAD SERVICES</div>
+      <p style="max-width:360px;margin-top:12px" data-i="footerText">Boggan waa mashruuc demo waxbarasho oo madax-bannaan.</p>
+    </div>
+    <div>
+      <h3 data-i="quick">Quick Links</h3>
+      <p style="margin-top:10px"><a href="#home" style="color:white" data-i="home">Home</a></p>
+      <p><a href="#services" style="color:white" data-i="services">Services</a></p>
+      <p><a href="#about" style="color:white" data-i="about">About</a></p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    © 2026 ZAAD Services Demo. <span data-i="rights">All rights reserved.</span>
+    <br><span data-i="disclaimer">Ma aha website rasmi ah oo Telesom leedahay.</span>
+  </div>
 </footer>
 
-<div class="modal" id="modal">
-  <div class="modal-content">
-    <h2 id="modalTitle">Service</h2>
-    <p id="modalText"></p>
-    <button class="close" onclick="closeModal()">
-      Close
-    </button>
-  </div>
-</div>
-
 <script>
-
-function openService(name) {
-  document.getElementById("modalTitle").innerText = name;
-
-  document.getElementById("modalText").innerText =
-    "Welcome to " + name +
-    ". This is a demonstration only. No real account access, payment or activation is available.";
-
-  document.getElementById("modal").style.display = "flex";
+const translations = {
+so:{
+home:"Hoyga",services:"Adeegyada",about:"Nagu Saabsan",contact:"Xiriir",
+welcome:"Madasha adeegyada dijitaalka ah",
+headline:"Adeegyo fudud. Nolol sahlan.",
+intro:"Ku baro adeegyada ZAAD hal meel, si fudud oo habaysan.",
+explore:"Baadh adeegyada",send:"Lacag dirid",
+ourservices:"Adeegyadeenna",serviceintro:"Dooro adeegga aad rabto inaad wax ka ogaato.",
+search:"Raadi adeeg...",details:"Faahfaahin →",
+balance:"Itus Haraaga",balanceDesc:"Baro sida loo hubiyo haraaga akoonkaaga.",
+transfer:"Lacag Dirid",transferDesc:"Macluumaad ku saabsan dirista lacagta.",
+withdraw:"Lacag La Bixid",withdrawDesc:"Baro adeegga lacag la bixidda.",
+deposit:"Lacag La Dhigid",depositDesc:"Macluumaad ku saabsan lacag dhigashada.",
+buy:"Ku Iibso",buyDesc:"Baro adeegga wax ku iibsiga.",
+history:"Itus Dhaqdhaqaaq",historyDesc:"Macluumaad ku saabsan dhaqdhaqaaqa akoonka.",
+voucherDesc:"Baro adeegga E-Voucher.",manage:"Maareyn Guud",manageDesc:"Macluumaadka maamulka adeegyada.",
+exit:"Ka Bax",exitDesc:"Macluumaad ku saabsan ka bixidda adeegga.",
+noresults:"Wax adeeg ah lama helin.",simple:"Fudud oo habboon",
+transferTitle:"Lacag dirid demo",transferText:"Tijaabi muuqaalka foomka lacag dirista. Tani waa tusaale waxbarasho oo keliya, mana fulinayso lacag diris dhab ah.",
+formTitle:"Lacag Dirid",formSub:"Foom demo — lacag dhab ah ma dirayo.",
+phone:"Lambarka qaataha",amount:"Lacagta",demoButton:"Tijaabi Demo",
+warning:"Demo keliya: lacag dhab ah lama dirayo. Ha gelin PIN ama OTP.",
+why:"Maxaad ka helaysaa?",whyText:"Naqshad fudud oo adeegyada kuu habaynaysa.",
+secure:"Ammaan",secureDesc:"Badbaadada xogtaada mudnaan sii.",
+fast:"Degdeg",fastDesc:"Hel adeegyada si sahlan.",
+access:"La heli karo",accessDesc:"Luqado kala duwan.",
+mobile:"Mobile Friendly",mobileDesc:"Telefoon iyo computer.",
+footerText:"Boggan waa mashruuc demo waxbarasho oo madax-bannaan.",
+quick:"Xiriir Degdeg ah",rights:"Xuquuqdu way dhawran tahay.",
+disclaimer:"Ma aha website rasmi ah oo Telesom leedahay."
+},
+en:{
+home:"Home",services:"Services",about:"About",contact:"Contact",
+welcome:"Digital services platform",headline:"Simple services. Easier life.",
+intro:"Explore ZAAD service information in one simple, organized place.",
+explore:"Explore Services",send:"Send Money",
+ourservices:"Our Services",serviceintro:"Choose a service to learn more.",
+search:"Search services...",details:"Learn more →",
+balance:"Check Balance",balanceDesc:"Learn about checking your account balance.",
+transfer:"Send Money",transferDesc:"Information about sending money.",
+withdraw:"Cash Withdrawal",withdrawDesc:"Learn about the withdrawal service.",
+deposit:"Cash Deposit",depositDesc:"Information about depositing money.",
+buy:"Buy with ZAAD",buyDesc:"Learn about purchasing services.",
+history:"Transaction History",historyDesc:"Information about account activity.",
+voucherDesc:"Learn about E-Voucher.",manage:"General Management",manageDesc:"Service management information.",
+exit:"Exit",exitDesc:"Information about exiting the service.",
+noresults:"No services found.",simple:"Simple and convenient",
+transferTitle:"Send Money Demo",transferText:"Try the appearance of a money transfer form. This is an educational example only and does not make real transfers.",
+formTitle:"Send Money",formSub:"Demo form — no real transaction.",
+phone:"Recipient phone number",amount:"Amount",demoButton:"Try Demo",
+warning:"Demo only: no real money is sent. Never enter a PIN or OTP.",
+why:"Why use this page?",whyText:"A simple design that organizes service information.",
+secure:"Security",secureDesc:"Always protect your personal information.",
+fast:"Convenient",fastDesc:"Find service information easily.",
+access:"Accessible",accessDesc:"Multiple languages.",
+mobile:"Mobile Friendly",mobileDesc:"Works on phones and computers.",
+footerText:"This is an independent educational demo project.",
+quick:"Quick Links",rights:"All rights reserved.",
+disclaimer:"This is not an official Telesom website."
+},
+ar:{
+home:"الرئيسية",services:"الخدمات",about:"معلومات عنا",contact:"اتصل بنا",
+welcome:"منصة الخدمات الرقمية",headline:"خدمات سهلة. حياة أسهل.",
+intro:"تعرّف على معلومات خدمات زاد في مكان واحد.",
+explore:"استكشف الخدمات",send:"إرسال الأموال",
+ourservices:"خدماتنا",serviceintro:"اختر خدمة لمعرفة المزيد.",
+search:"ابحث عن خدمة...",details:"التفاصيل ←",
+balance:"معرفة الرصيد",balanceDesc:"تعرف على كيفية معرفة رصيد حسابك.",
+transfer:"إرسال الأموال",transferDesc:"معلومات حول إرسال الأموال.",
+withdraw:"سحب الأموال",withdrawDesc:"تعرف على خدمة السحب.",
+deposit:"إيداع الأموال",depositDesc:"معلومات حول إيداع الأموال.",
+buy:"الشراء",buyDesc:"تعرف على خدمة الشراء.",
+history:"سجل المعاملات",historyDesc:"معلومات حول نشاط الحساب.",
+voucherDesc:"تعرف على خدمة القسائم الإلكترونية.",
+manage:"الإدارة العامة",manageDesc:"معلومات إدارة الخدمات.",
+exit:"خروج",exitDesc:"معلومات حول الخروج من الخدمة.",
+noresults:"لم يتم العثور على خدمات.",simple:"بسيط ومريح",
+transferTitle:"تجربة إرسال الأموال",transferText:"جرّب شكل نموذج إرسال الأموال. هذا مثال تعليمي فقط ولا ينفذ أي تحويل حقيقي.",
+formTitle:"إرسال الأموال",formSub:"نموذج تجريبي — لا توجد معاملة حقيقية.",
+phone:"رقم هاتف المستلم",amount:"المبلغ",demoButton:"تجربة",
+warning:"للتجربة فقط: لا يتم إرسال أموال حقيقية. لا تدخل رقم PIN أو OTP.",
+why:"لماذا تستخدم هذه الصفحة؟",whyText:"تصميم بسيط ينظم معلومات الخدمات.",
+secure:"الأمان",secureDesc:"احرص دائماً على حماية معلوماتك.",
+fast:"سريع",fastDesc:"اعثر على معلومات الخدمات بسهولة.",
+access:"متاح",accessDesc:"لغات متعددة.",
+mobile:"متوافق مع الهاتف",mobileDesc:"يعمل على الهاتف والكمبيوتر.",
+footerText:"هذا مشروع تجريبي تعليمي مستقل.",
+quick:"روابط سريعة",rights:"جميع الحقوق محفوظة.",
+disclaimer:"هذا ليس موقعاً رسمياً لشركة تيليسوم."
 }
+};
 
-function closeModal() {
-  document.getElementById("modal").style.display = "none";
+function setLanguage(lang){
+ const t=translations[lang];
+ document.documentElement.lang=lang;
+ document.documentElement.dir=lang==="ar"?"rtl":"ltr";
+ document.querySelectorAll("[data-i]").forEach(el=>{
+   const key=el.dataset.i;
+   if(t[key]) el.textContent=t[key];
+ });
+ document.querySelectorAll("[data-i-placeholder]").forEach(el=>{
+   const key=el.dataset.iPlaceholder;
+   if(t[key]) el.placeholder=t[key];
+ });
 }
+document.getElementById("language").addEventListener("change",e=>setLanguage(e.target.value));
 
-function demoMessage() {
-  alert("This is a demo package. Real activation is not available.");
+document.getElementById("search").addEventListener("input",function(){
+ const q=this.value.toLowerCase().trim();
+ let count=0;
+ document.querySelectorAll(".service").forEach(card=>{
+   const match=card.dataset.name.toLowerCase().includes(q) ||
+     card.textContent.toLowerCase().includes(q);
+   card.style.display=match?"block":"none";
+   if(match) count++;
+ });
+ document.getElementById("empty").style.display=count?"none":"block";
+});
+
+function showInfo(key){
+ const messages={
+ balance:"Itus Haraaga — adeeggan wuxuu ku saabsan yahay hubinta haraaga akoonka. Faahfaahinta rasmiga ah ka hubi Telesom.",
+ withdraw:"Lacag La Bixid — adeeggan wuxuu ku saabsan yahay lacag bixidda. La xiriir adeeg-bixiyaha rasmiga ah.",
+ deposit:"Lacag La Dhigid — adeeggan wuxuu ku saabsan yahay lacag dhigashada.",
+ buy:"Ku Iibso — adeeggan wuxuu ku saabsan yahay wax ku iibsiga.",
+ history:"Itus Dhaqdhaqaaq — adeeggan wuxuu ku saabsan yahay taariikhda dhaqdhaqaaqa akoonka.",
+ voucher:"E-Voucher — adeegga voucher-ka elektaroonigga ah.",
+ manage:"Maareyn Guud — macluumaadka maamulka adeegyada.",
+ exit:"Ka Bax — macluumaadka ka bixidda adeegga."
+ };
+ alert(messages[key] || "Macluumaad dheeraad ah.");
 }
-
-function goServices() {
-  document.getElementById("serviceTitle").scrollIntoView({
-    behavior: "smooth"
-  });
+function goTransfer(){
+ document.getElementById("transfer").scrollIntoView({behavior:"smooth"});
 }
-
-function showMenu() {
-  let choice = prompt(
-    "Type a section:\n1. Services\n2. Bundles\n3. Support"
-  );
-
-  if (choice === "1") {
-    goServices();
-  } else if (choice === "2") {
-    document.getElementById("bundles").scrollIntoView({
-      behavior: "smooth"
-    });
-  } else if (choice === "3") {
-    document.getElementById("support").scrollIntoView({
-      behavior: "smooth"
-    });
-  }
-}
-
-function searchServices() {
-  let value = document.getElementById("search")
-    .value.toLowerCase();
-
-  let cards = document.querySelectorAll(".card");
-
-  cards.forEach(function(card) {
-    let name = card.getAttribute("data-name");
-
-    card.style.display =
-      name.includes(value) ? "block" : "none";
-  });
-}
-
-document.getElementById("year").innerText =
-  new Date().getFullYear();
-
+document.getElementById("transferForm").addEventListener("submit",function(e){
+ e.preventDefault();
+ const phone=document.getElementById("phone").value.trim();
+ const amount=document.getElementById("amount").value;
+ const toast=document.getElementById("toast");
+ if(!phone || Number(amount)<=0){
+   toast.style.display="block";
+   toast.textContent="Fadlan geli xog sax ah.";
+   return;
+ }
+ toast.style.display="block";
+ toast.textContent="Demo waa la tijaabiyey. Lacag dhab ah lama dirin.";
+ this.reset();
+});
 </script>
-
 </body>
 </html>
