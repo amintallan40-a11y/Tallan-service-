@@ -576,6 +576,14 @@ function setLanguage(lang){
  });
 }
 document.getElementById("language").addEventListener("change",e=>setLanguage(e.target.value));
+  // Activate the selected language when the page opens
+const languageSelect = document.getElementById("language");
+
+languageSelect.addEventListener("change", function () {
+    setLanguage(this.value);
+});
+
+setLanguage(languageSelect.value);
 
 document.getElementById("search").addEventListener("input",function(){
  const q=this.value.toLowerCase().trim();
