@@ -1,642 +1,93 @@
-
 <!DOCTYPE html>
-<html lang="EN">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Tallan Services  - Adeegyo casri ah oo fudud.">
-  <title>TALLAN SERVICE | Official Website</title>
-<meta name="description" content="TALLAN SERVICE - Adeegyo digital ah oo dhab ah 
-</script>
+<title>TALLAN SERVICE | Official Website</title>
+<meta name="description" content="TALLAN SERVICE - Modern digital services and ZAAD service information.">
+<meta name="theme-color" content="#078b52">
+<meta property="og:site_name" content="TALLAN SERVICE">
+<meta property="og:title" content="TALLAN SERVICE | Official Website">
+<meta property="og:description" content="Explore modern digital services in one place.">
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebSite",
-  "name": "TALLAN SERVICE",
-  "alternateName": "TALLAN",
-  "url": "https://amintallan40-a11y.github.io/Tallan-service-/"
-}
+{"@context":"https://schema.org","@type":"WebSite","name":"TALLAN SERVICE","alternateName":"TALLAN","url":"https://amintallan40-a11y.github.io/Tallan-service/"}
 </script>
 <style>
-:root {
-  --green:#078b52;
-  --dark:#075b39;
-  --light:#eaf8f1;
-  --text:#18352a;
-  --muted:#718078;
-  --white:#fff;
-  --shadow:0 12px 35px rgba(0,70,40,.09);
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{
-  font-family:Arial,Helvetica,sans-serif;
-  background:#f6faf8;
-  color:var(--text);
-  line-height:1.6;
-}
-button,input,select{font:inherit}
-button{cursor:pointer}
-header{
-  background:#fff;
-  position:sticky;
-  top:0;
-  z-index:10;
-  box-shadow:0 2px 15px rgba(0,0,0,.05);
-}
-.nav{
-  max-width:1180px;
-  margin:auto;
-  padding:16px 22px;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:20px;
-}
-.logo{
-  display:flex;
-  align-items:center;
-  gap:10px;
-  color:var(--green);
-  font-size:25px;
-  font-weight:900;
-}
-.logo-icon{
-  width:42px;height:42px;
-  background:var(--green);
-  color:white;
-  display:grid;
-  place-items:center;
-  border-radius:13px;
-  font-size:23px;
-}
-nav{display:flex;gap:24px;align-items:center}
-nav a{
-  color:#52645b;
-  text-decoration:none;
-  font-size:14px;
-  font-weight:700;
-}
-nav a:hover{color:var(--green)}
-.lang{
-  border:1px solid #dce9e1;
-  padding:9px 12px;
-  border-radius:9px;
-  color:var(--dark);
-  background:white;
-}
-.hero{
-  max-width:1180px;
-  margin:35px auto;
-  padding:0 22px;
-}
-.hero-box{
-  background:linear-gradient(120deg,#075b39,#079b5b);
-  color:white;
-  border-radius:25px;
-  padding:65px 55px;
-  display:grid;
-  grid-template-columns:1.4fr 1fr;
-  align-items:center;
-  gap:30px;
-  overflow:hidden;
-  position:relative;
-}
-.eyebrow{
-  color:#c6f5dc;
-  font-size:13px;
-  font-weight:bold;
-  letter-spacing:2px;
-  text-transform:uppercase;
-}
-.hero h1{
-  font-size:clamp(35px,5vw,58px);
-  line-height:1.12;
-  margin:16px 0;
-}
-.hero p{color:#e0f5e9;max-width:530px}
-.hero-actions{display:flex;gap:12px;margin-top:27px;flex-wrap:wrap}
-.btn{
-  display:inline-block;
-  border:0;
-  border-radius:10px;
-  padding:13px 20px;
-  font-weight:bold;
-  text-decoration:none;
-}
-.btn-white{background:white;color:var(--dark)}
-.btn-outline{border:1px solid #bdebd1;color:white;background:transparent}
-.hero-art{
-  justify-self:center;
-  width:210px;height:210px;
-  border:1px solid rgba(255,255,255,.3);
-  border-radius:50%;
-  display:grid;place-items:center;
-  background:rgba(255,255,255,.1);
-  font-size:100px;
-}
-.section{
-  max-width:1180px;
-  margin:65px auto;
-  padding:0 22px;
-}
-.section-heading{
-  display:flex;
-  justify-content:space-between;
-  align-items:end;
-  gap:15px;
-  margin-bottom:25px;
-}
-.section-heading h2{font-size:29px}
-.section-heading p{color:var(--muted);font-size:14px}
-.search{
-  width:100%;
-  max-width:350px;
-  padding:13px 15px;
-  border:1px solid #dce9e1;
-  border-radius:10px;
-  outline:none;
-  background:white;
-}
-.search:focus,.field input:focus{
-  border-color:var(--green);
-  box-shadow:0 0 0 3px #078b5218;
-}
-.services{
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:18px;
-}
-.service{
-  background:white;
-  border:1px solid #edf2ef;
-  padding:23px;
-  border-radius:17px;
-  box-shadow:var(--shadow);
-  transition:.2s;
-}
-.service:hover{transform:translateY(-5px);border-color:#b6e5cc}
-.service-icon{
-  width:52px;height:52px;
-  display:grid;place-items:center;
-  background:var(--light);
-  border-radius:14px;
-  font-size:25px;
-  margin-bottom:16px;
-}
-.service h3{font-size:17px;margin-bottom:6px}
-.service p{font-size:13px;color:var(--muted);min-height:40px}
-.service button{
-  margin-top:15px;
-  border:0;background:transparent;
-  color:var(--green);font-weight:bold;
-}
-.transfer-area{
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:25px;
-  align-items:center;
-}
-.transfer-info{
-  background:var(--light);
-  padding:35px;
-  border-radius:20px;
-}
-.transfer-info h2{font-size:30px;margin:12px 0}
-.transfer-info p{color:#61766b}
-.transfer-card{
-  background:white;
-  padding:30px;
-  border-radius:20px;
-  box-shadow:var(--shadow);
-}
-.transfer-card h3{font-size:22px;margin-bottom:5px}
-.transfer-card>p{font-size:13px;color:var(--muted);margin-bottom:20px}
-.field{margin:15px 0}
-.field label{display:block;font-weight:bold;font-size:13px;margin-bottom:7px}
-.field input{
-  width:100%;
-  border:1px solid #dce9e1;
-  padding:13px;
-  border-radius:9px;
-  outline:none;
-}
-.submit{
-  width:100%;
-  border:0;
-  background:var(--green);
-  color:white;
-  padding:14px;
-  border-radius:10px;
-  font-weight:bold;
-  margin-top:10px;
-}
-.submit:hover{background:var(--dark)}
-.notice{
-  margin-top:15px;
-  padding:12px;
-  background:#fff8e8;
-  color:#806022;
-  border-radius:9px;
-  font-size:12px;
-}
-.features{
-  display:grid;
-  grid-template-columns:repeat(4,1fr);
-  gap:15px;
-}
-.feature{
-  text-align:center;
-  background:white;
-  padding:22px 12px;
-  border-radius:15px;
-}
-.feature span{font-size:27px}
-.feature h3{font-size:15px;margin-top:9px}
-.feature p{font-size:12px;color:var(--muted)}
-footer{
-  margin-top:70px;
-  background:#073f2a;
-  color:white;
-  padding:40px 22px 20px;
-}
-.footer-inner{
-  max-width:1180px;
-  margin:auto;
-  display:flex;
-  justify-content:space-between;
-  gap:25px;
-  flex-wrap:wrap;
-}
-footer p{color:#c4ddcf;font-size:13px}
-.footer-bottom{
-  max-width:1180px;margin:25px auto 0;
-  padding-top:18px;
-  border-top:1px solid #ffffff25;
-  color:#c4ddcf;font-size:12px;
-}
-.empty{display:none;color:var(--muted);padding:20px}
-.toast{
-  display:none;
-  margin-top:14px;
-  padding:12px;
-  border-radius:9px;
-  background:#eaf8f1;
-  color:#075b39;
-  font-size:13px;
-}
-[dir="rtl"]{text-align:right}
-@media(max-width:800px){
-  nav{display:none}
-  .hero-box{grid-template-columns:1fr;padding:40px 25px}
-  .hero-art{display:none}
-  .services{grid-template-columns:repeat(2,1fr)}
-  .transfer-area{grid-template-columns:1fr}
-  .features{grid-template-columns:repeat(2,1fr)}
-}
-@media(max-width:480px){
-  .services{grid-template-columns:1fr}
-  .section-heading{align-items:stretch;flex-direction:column}
-  .search{max-width:none}
-  .hero{margin-top:20px}
-  .hero-box{border-radius:17px}
-  .section{margin:45px auto}
-}
+:root{--green:#078b52;--deep:#075b39;--bg:#f4f8f5;--card:#fff;--text:#17251e;--muted:#718078;--line:#e2ebe5;--shadow:0 12px 35px rgba(0,60,35,.07)}
+[data-theme=dark]{--bg:#101b16;--card:#192820;--text:#f0f7f2;--muted:#a2b2a8;--line:#2a3c31;--shadow:0 12px 35px rgba(0,0,0,.2)}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{font-family:Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;transition:.2s}button,input,select{font:inherit}button{cursor:pointer}a{text-decoration:none;color:inherit}.container{width:min(1160px,92%);margin:auto}
+header{position:sticky;top:0;z-index:20;background:var(--card);border-bottom:1px solid var(--line)}.navbar{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:16px}.logo{display:flex;align-items:center;gap:10px;color:var(--green);font-weight:900;font-size:21px}.logo-icon{width:42px;height:42px;border-radius:13px;background:var(--green);color:white;display:grid;place-items:center}.logo small{display:block;font-size:10px;letter-spacing:2px;color:var(--muted)}
+.nav-links{display:flex;gap:22px}.nav-links a{font-size:14px;font-weight:bold;color:var(--muted)}.nav-links a:hover{color:var(--green)}.nav-actions{display:flex;gap:8px}.icon-btn{width:42px;height:42px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--text);font-size:19px}.menu-btn{display:none}
+.primary,.outline{display:inline-flex;align-items:center;justify-content:center;padding:12px 20px;border-radius:12px;font-weight:bold;border:0}.primary{background:var(--green);color:white}.primary:hover{background:var(--deep)}.outline{border:1px solid var(--green);color:var(--green)}
+.hero{padding:80px 0;background:radial-gradient(circle at 85% 20%,rgba(182,232,60,.17),transparent 28%)}.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:45px;align-items:center}.eyebrow{font-size:12px;letter-spacing:3px;color:var(--green);font-weight:900;margin-bottom:13px}.hero h1{font-size:clamp(42px,6vw,68px);line-height:1.08;letter-spacing:-2px;margin-bottom:18px}.green{color:var(--green)}.hero p,.section-heading p,.info-card p{color:var(--muted)}.hero p{font-size:17px;max-width:520px;margin-bottom:25px}.hero-buttons{display:flex;gap:12px;flex-wrap:wrap}
+.visual{min-height:330px;border-radius:28px;background:linear-gradient(145deg,#078b52,#034b30);display:grid;place-items:center;position:relative;overflow:hidden;box-shadow:0 25px 55px rgba(7,139,82,.2)}.phone{background:white;color:#078b52;border:8px solid #17251e;border-radius:28px;width:185px;height:265px;text-align:center;padding:28px 12px;z-index:1;transform:rotate(-5deg);box-shadow:0 20px 40px #0005}.phone strong{display:block;font-size:28px;margin:25px 0 4px}.phone small{color:#718078}.phone-icon{margin:20px auto 0;width:60px;height:60px;border-radius:50%;background:#e5f7ec;display:grid;place-items:center;font-size:28px}
+.section{padding:65px 0}.section-heading{margin-bottom:28px}.section-heading h2{font-size:32px;margin-bottom:6px}.layout{display:grid;grid-template-columns:1.3fr .8fr;gap:22px;align-items:start}.services{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.service{padding:20px 16px;min-height:150px;background:var(--card);border:1px solid var(--line);border-radius:17px;box-shadow:var(--shadow);cursor:pointer;transition:.2s}.service:hover{transform:translateY(-4px);border-color:var(--green)}.service-icon{width:44px;height:44px;border-radius:13px;background:#078b5218;color:var(--green);display:grid;place-items:center;font-size:23px;margin-bottom:12px}.service h3{font-size:15px}.service p{font-size:12px;color:var(--muted);margin-top:4px}
+.send-card,.info-card{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}.send-head{background:linear-gradient(120deg,#078b52,#075b39);color:white;padding:22px}.send-head p{color:#d9f3e5;font-size:13px}.send-body{padding:22px}.field{margin-bottom:15px}.field label{display:block;font-weight:bold;font-size:13px;margin-bottom:6px}.field input{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--text)}.full{width:100%}.notice{padding:12px;margin-top:13px;border-radius:10px;background:#078b5215;color:var(--green);font-size:12px}
+.features{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:25px;text-align:center}.features span{font-size:25px;color:var(--green)}.features strong{display:block;font-size:13px;margin-top:7px}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.info-card{padding:26px}.info-card p{margin-top:10px}
+footer{background:#063c28;color:white;padding:40px 0 18px;margin-top:35px}.footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:25px}.footer-row p{color:#c0d7c9;font-size:13px}.footer-bottom{text-align:center;border-top:1px solid #ffffff25;padding-top:17px;color:#c0d7c9;font-size:12px}
+.modal{display:none;position:fixed;inset:0;z-index:50;background:#0009;padding:18px;align-items:center;justify-content:center}.modal.show{display:flex}.modal-box{width:min(430px,100%);max-height:85vh;overflow:auto;background:var(--card);color:var(--text);border-radius:20px;padding:25px;box-shadow:0 20px 60px #0004}.modal-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:22px}.close{border:1px solid var(--line);border-radius:9px;width:36px;height:36px;background:var(--bg);color:var(--text);font-size:20px}.setting{margin-bottom:22px}.setting h3{font-size:15px;margin-bottom:10px}.choices{display:flex;gap:9px;flex-wrap:wrap}.choices button{padding:10px 13px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--text)}.choices button.active{background:var(--green);color:white;border-color:var(--green)}#languageSelect{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--text)}.toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,100px);opacity:0;z-index:90;background:#075b39;color:white;padding:12px 18px;border-radius:10px;transition:.25s;text-align:center;max-width:90%}.toast.show{transform:translate(-50%,0);opacity:1}.empty{display:none;grid-column:1/-1;text-align:center;color:var(--muted);padding:20px}
+@media(max-width:900px){.nav-links{display:none;position:absolute;top:74px;left:0;right:0;padding:20px;background:var(--card);border-bottom:1px solid var(--line);flex-direction:column}.nav-links.open{display:flex}.menu-btn{display:block}.hero-grid,.layout{grid-template-columns:1fr}}
+@media(max-width:600px){.hero{padding:52px 0}.visual{min-height:285px}.services{grid-template-columns:repeat(2,1fr)}.features{grid-template-columns:repeat(2,1fr)}.about-grid{grid-template-columns:1fr}.section{padding:48px 0}}
+@media(max-width:360px){.services{grid-template-columns:1fr}}
 </style>
 </head>
-
 <body>
-<header>
-  <div class="nav">
-    <div class="logo">
-      <div class="logo-icon">T</div>
-      <span>Tallan <small style="font-size:12px;color:#718078">SERVICES</small></span>
-    </div>
-    <nav>
-      <a href="#home" data-i="home">Home</a>
-      <a href="#services" data-i="services">Services</a>
-      <a href="#about" data-i="about">About</a>
-      <a href="#contact" data-i="contact">Contact</a>
-    </nav>
-    <select class="lang" id="language" aria-label="Choose language">
-      <option value="en">EN</option>
-      <option value="so">SO</option>
-      <option value="ar">AR</option>
-    </select>
-  </div>
-</header>
-
+<header><div class="container navbar">
+<a class="logo" href="#home"><span class="logo-icon">T</span><span>TALLAN<small>SERVICE</small></span></a>
+<nav class="nav-links" id="navLinks"><a href="#home" data-t="home">Home</a><a href="#services" data-t="services">Services</a><a href="#about" data-t="about">About</a><a href="#contact" data-t="contact">Contact</a></nav>
+<div class="nav-actions"><button class="icon-btn" id="searchBtn" aria-label="Search">⌕</button><button class="icon-btn" id="settingsBtn" aria-label="Settings">⚙</button><button class="icon-btn menu-btn" id="menuBtn" aria-label="Menu">☰</button></div>
+</div></header>
 <main>
-<section class="hero" id="home">
-  <div class="hero-box">
-    <div>
-      <div class="eyebrow" data-i="welcome">Digital services platform</div>
-      <h1 data-i="headline">Adeegyo fudud. Nolol sahlan.</h1>
-      <p data-i="intro">Ku baro adeegyada ZAAD hal meel, si fudud oo habaysan.</p>
-      <div class="hero-actions">
-        <a class="btn btn-white" href="#services" data-i="explore">Baadh adeegyada</a>
-        <a class="btn btn-outline" href="#transfer" data-i="send">Lacag dirid</a>
-      </div>
-    </div>
-    <div class="hero-art">◈</div>
-  </div>
-</section>
-
-<section class="section" id="services">
-  <div class="section-heading">
-    <div>
-      <h2 data-i="ourservices">Adeegyadeenna</h2>
-      <p data-i="serviceintro">Dooro adeegga aad rabto inaad wax ka ogaato.</p>
-    </div>
-    <input class="search" id="search" placeholder="Raadi adeeg..." data-i-placeholder="search">
-  </div>
-
-  <div class="services" id="serviceGrid">
-    <article class="service" data-name="itus haraaga balance">
-      <div class="service-icon">💳</div>
-      <h3 data-i="balance">Itus Haraaga</h3>
-      <p data-i="balanceDesc">Baro sida loo hubiyo haraaga akoonkaaga.</p>
-      <button onclick="showInfo('balance')" data-i="details">Faahfaahin →</button>
-    </article>
-
-    <article class="service" data-name="lacag dirid send money transfer">
-      <div class="service-icon">📲</div>
-      <h3 data-i="transfer">Lacag Dirid</h3>
-      <p data-i="transferDesc">Macluumaad ku saabsan dirista lacagta.</p>
-      <button onclick="goTransfer()" data-i="details">Faahfaahin →</button>
-    </article>
-
-    <article class="service" data-name="lacag la bixid withdraw">
-      <div class="service-icon">🏧</div>
-      <h3 data-i="withdraw">Lacag La Bixid</h3>
-      <p data-i="withdrawDesc">Baro adeegga lacag la bixidda.</p>
-      <button onclick="showInfo('withdraw')" data-i="details">Faahfaahin →</button>
-    </article>
-
-    <article class="service" data-name="lacag la dhigid deposit">
-      <div class="service-icon">💰</div>
-      <h3 data-i="deposit">Lacag La Dhigid</h3>
-      <p data-i="depositDesc">Macluumaad ku saabsan lacag dhigashada.</p>
-      <button onclick="showInfo('deposit')" data-i="details">Faahfaahin →</button>
-    </article>
-
-    <article class="service" data-name="ku iibso purchase buy">
-      <div class="service-icon">🛍️</div>
-      <h3 data-i="buy">Ku Iibso</h3>
-      <p data-i="buyDesc">Baro adeegga wax ku iibsiga.</p>
-      <button onclick="showInfo('buy')" data-i="details">Faahfaahin →</button>
-    </article>
-
-    <article class="service" data-name="itus dhaqdhaqaaq history">
-      <div class="service-icon">📊</div>
-      <h3 data-i="history">Itus Dhaqdhaqaaq</h3>
-      <p data-i="historyDesc">Macluumaad ku saabsan dhaqdhaqaaqa akoonka.</p>
-      <button onclick="showInfo('history')" data-i="details">Faahfaahin →</button>
-    </article>
-
-    <article class="service" data-name="e-voucher voucher">
-      <div class="service-icon">🎟️</div>
-      <h3>E-Voucher</h3>
-      <p data-i="voucherDesc">Baro adeegga E-Voucher.</p>
-      <button onclick="showInfo('voucher')" data-i="details">Faahfaahin →</button>
-    </article>
-
-    <article class="service" data-name="maareyn guud management">
-      <div class="service-icon">⚙️</div>
-      <h3 data-i="manage">Maareyn Guud</h3>
-      <p data-i="manageDesc">Macluumaadka maamulka adeegyada.</p>
-      <button onclick="showInfo('manage')" data-i="details">Faahfaahin →</button>
-    </article>
-
-    <article class="service" data-name="ka bax exit">
-      <div class="service-icon">↪️</div>
-      <h3 data-i="exit">Ka Bax</h3>
-      <p data-i="exitDesc">Macluumaad ku saabsan ka bixidda adeegga.</p>
-      <button onclick="showInfo('exit')" data-i="details">Faahfaahin →</button>
-    </article>
-  </div>
-  <p class="empty" id="empty" data-i="noresults">Wax adeeg ah lama helin.</p>
-</section>
-
-<section class="section" id="transfer">
-  <div class="transfer-area">
-    <div class="transfer-info">
-      <div class="eyebrow" style="color:#078b52" data-i="simple">Simple and convenient</div>
-      <h2 data-i="transferTitle">Lacag dirid demo</h2>
-      <p data-i="transferText">Tijaabi muuqaalka foomka lacag dirista. Tani waa tusaale waxbarasho oo keliya, mana fulinayso lacag diris dhab ah.</p>
-    </div>
-
-    <form class="transfer-card" id="transferForm">
-      <h3 data-i="formTitle">Send Money</h3>
-      <p data-i="formSub">Demo form — no real transaction.</p>
-      <div class="field">
-        <label for="phone" data-i="phone">Lambarka qaataha</label>
-        <input id="phone" type="tel" placeholder="Tusaale: 63XXXXXXX" required>
-      </div>
-      <div class="field">
-        <label for="amount" data-i="amount">Lacagta</label>
-        <input id="amount" type="number" min="1" placeholder="Tusaale: 10" required>
-      </div>
-      <button class="submit" type="submit" data-i="demoButton">Tijaabi Demo</button>
-      <div class="notice" data-i="warning">Demo keliya: lacag dhab ah lama dirayo. Ha gelin PIN ama OTP.</div>
-      <div class="toast" id="toast" role="status"></div>
-    </form>
-  </div>
-</section>
-
-<section class="section" id="about">
-  <div class="section-heading">
-    <div>
-      <h2 data-i="why">Maxaad ka helaysaa?</h2>
-      <p data-i="whyText">Naqshad fudud oo adeegyada kuu habaynaysa.</p>
-    </div>
-  </div>
-  <div class="features">
-    <div class="feature"><span>🔒</span><h3 data-i="secure">Ammaan</h3><p data-i="secureDesc">Badbaadada xogtaada mudnaan sii.</p></div>
-    <div class="feature"><span>⚡</span><h3 data-i="fast">Degdeg</h3><p data-i="fastDesc">Hel adeegyada si sahlan.</p></div>
-    <div class="feature"><span>🌍</span><h3 data-i="access">La heli karo</h3><p data-i="accessDesc">Luqado kala duwan.</p></div>
-    <div class="feature"><span>📱</span><h3 data-i="mobile">Mobile Friendly</h3><p data-i="mobileDesc">Telefoon iyo computer.</p></div>
-  </div>
-</section>
+<section class="hero" id="home"><div class="container hero-grid"><div><div class="eyebrow" data-t="welcome">WELCOME TO TALLAN SERVICE</div><h1><span class="green">TALLAN</span><br>SERVICE</h1><p data-t="heroText">Modern digital services in one place. Explore services, learn about ZAAD and discover convenient digital solutions.</p><div class="hero-buttons"><a class="primary" href="#services" data-t="explore">Explore Services →</a><a class="outline" href="#about" data-t="learn">Learn More</a></div></div><div class="visual"><div class="phone"><small>WELCOME</small><strong>ZAAD</strong><small>by Telesom</small><div class="phone-icon">↗</div><small>SEND • RECEIVE • PAY</small></div></div></div></section>
+<section class="section container" id="services"><div class="section-heading"><div class="eyebrow">TALLAN SERVICE</div><h2 data-t="ourServices">Our ZAAD Services</h2><p data-t="choose">Choose a service to get started.</p></div>
+<div class="layout"><div class="services" id="servicesGrid">
+<article class="service" data-key="balance" data-search="balance haraaga"><div class="service-icon">◉</div><h3 data-t="balance">Check Balance</h3><p data-t="balanceDesc">Check your account balance.</p></article>
+<article class="service" data-key="send" data-search="send money lacag dir"><div class="service-icon">➤</div><h3 data-t="send">Send Money</h3><p data-t="sendDesc">Send money to another number.</p></article>
+<article class="service" data-key="withdraw" data-search="withdraw cash lacag bixid"><div class="service-icon">▣</div><h3 data-t="withdraw">Withdraw Cash</h3><p data-t="withdrawDesc">Withdraw money from your account.</p></article>
+<article class="service" data-key="deposit" data-search="deposit lacag dhig"><div class="service-icon">↓</div><h3 data-t="deposit">Deposit Money</h3><p data-t="depositDesc">Deposit money into an account.</p></article>
+<article class="service" data-key="buy" data-search="buy payment shopping"><div class="service-icon">▧</div><h3 data-t="buy">Pay for Services</h3><p data-t="buyDesc">Explore payment services.</p></article>
+<article class="service" data-key="history" data-search="history transactions"><div class="service-icon">☷</div><h3 data-t="history">Transactions</h3><p data-t="historyDesc">View transaction information.</p></article>
+<article class="service" data-key="voucher" data-search="voucher evoucher"><div class="service-icon">▤</div><h3 data-t="voucher">E-Voucher</h3><p data-t="voucherDesc">Explore voucher services.</p></article>
+<article class="service" data-key="manage" data-search="manage account settings"><div class="service-icon">⚙</div><h3 data-t="manage">Manage Account</h3><p data-t="manageDesc">Account management information.</p></article>
+<article class="service" data-key="exit" data-search="exit logout"><div class="service-icon">↪</div><h3 data-t="exit">Exit Service</h3><p data-t="exitDesc">Return to the homepage.</p></article>
+<div class="empty" id="empty">No matching services found.</div></div>
+<aside class="send-card" id="sendPanel"><div class="send-head"><h3>➤ <span data-t="send">Send Money</span></h3><p data-t="sendSubtitle">Send Money Anywhere</p></div><div class="send-body"><form id="sendForm"><div class="field"><label data-t="recipient">Recipient Number</label><input id="recipient" type="tel" placeholder="63XXXXXXXX" required maxlength="15"></div><div class="field"><label data-t="amount">Amount</label><input id="amount" type="number" min=".01" step=".01" placeholder="Example: 5.00" required></div><button class="primary full" type="submit" data-t="sendDemo">Send (Demo)</button></form><div class="notice" data-t="demoNotice">✓ Demonstration only. No real money will be transferred.</div></div></aside></div></section>
+<section class="section container"><div class="features"><div><span>🛡</span><strong data-t="secure">Secure & Reliable</strong></div><div><span>⚡</span><strong data-t="fast">Fast Services</strong></div><div><span>◉</span><strong data-t="support">Customer Support</strong></div><div><span>🌐</span><strong data-t="coverage">Wide Coverage</strong></div></div></section>
+<section class="section container" id="about"><div class="section-heading"><div class="eyebrow">ABOUT US</div><h2 data-t="aboutTitle">About TALLAN SERVICE</h2></div><div class="about-grid"><div class="info-card"><h3 data-t="aboutHeading">Digital Services Made Simple</h3><p data-t="aboutText">TALLAN SERVICE is a demonstration website designed to make digital service information easy to explore.</p></div><div class="info-card"><h3 data-t="why">Why Choose Us?</h3><p data-t="whyText">Clean design, easy navigation, responsive layout and multiple language options.</p></div></div></section>
+<section class="section container" id="contact"><div class="info-card"><div class="eyebrow">GET IN TOUCH</div><h2 data-t="contactTitle">Contact TALLAN SERVICE</h2><p data-t="contactText">Thank you for visiting TALLAN SERVICE. Contact details can be added here.</p></div></section>
 </main>
-
-<footer id="contact">
-  <div class="footer-inner">
-    <div>
-      <div class="logo" style="color:white">TALLAN SERVICES</div>
-      <p style="max-width:360px;margin-top:12px" data-i="footerText">Boggan waa mashruuc demo waxbarasho oo madax-bannaan.</p>
-    </div>
-    <div>
-      <h3 data-i="quick">Quick Links</h3>
-      <p style="margin-top:10px"><a href="#home" style="color:white" data-i="home">Home</a></p>
-      <p><a href="#services" style="color:white" data-i="services">Services</a></p>
-      <p><a href="#about" style="color:white" data-i="about">About</a></p>
-    </div>
-  </div>
-  <div class="footer-bottom">
-    © 2026 Tallan Services . <span data-i="rights">All rights reserved.</span>
-    <br><span data-i="disclaimer">Ma aha website rasmi ah oo Telesom leedahay.</span>
-  </div>
-</footer>
-
+<footer><div class="container"><div class="footer-row"><div><strong style="font-size:24px;color:#b6e83c">TALLAN SERVICE</strong><p data-t="footerText">Modern Digital Services.</p></div><div><strong>Quick Links</strong><p><a href="#home">Home</a> · <a href="#services">Services</a> · <a href="#about">About</a></p></div></div><div class="footer-bottom">© 2026 TALLAN SERVICE. All rights reserved.<br>Independent demonstration website. Not an official Telesom or ZAAD platform.</div></div></footer>
+<div class="modal" id="settingsModal"><div class="modal-box"><div class="modal-top"><h2 data-t="settings">Settings</h2><button class="close" id="closeSettings">×</button></div><div class="setting"><h3 data-t="appearance">Appearance</h3><div class="choices"><button id="lightMode">☀ White Mode</button><button id="darkMode">☾ Dark Mode</button></div></div><div class="setting"><h3 data-t="language">Language</h3><select id="languageSelect"><option value="en">🇬🇧 English</option><option value="so">🇸🇴 Somali</option><option value="ar">🇸🇦 Arabic</option><option value="fr">🇫🇷 French</option><option value="sw">🇰🇪 Swahili</option><option value="am">🇪🇹 Amharic</option><option value="tr">🇹🇷 Turkish</option><option value="hi">🇮🇳 Hindi</option><option value="ur">🇵🇰 Urdu</option><option value="zh">🇨🇳 Chinese</option></select></div><button class="primary full" id="saveSettings" data-t="save">Save Settings</button></div></div>
+<div class="modal" id="serviceModal"><div class="modal-box"><div class="modal-top"><h2 id="serviceTitle">Service</h2><button class="close" id="closeService">×</button></div><p id="serviceDescription" style="color:var(--muted);margin-bottom:20px"></p><button class="primary full" id="serviceOK">OK</button></div></div>
+<div class="toast" id="toast"></div>
 <script>
-const translations = {
-so:{
-home:"Hoyga",services:"Adeegyada",about:"Nagu Saabsan",contact:"number "+252636378385",
-welcome:"Madasha adeegyada dijitaalka ah",
-headline:"Adeegyo fudud. Nolol sahlan.",
-intro:"Ku baro adeegyada ZAAD hal meel, si fudud oo habaysan.",
-explore:"Baadh adeegyada",send:"Lacag dirid",
-ourservices:"Adeegyadeenna",serviceintro:"Dooro adeegga aad rabto inaad wax ka ogaato.",
-search:"Raadi adeeg...",details:"Faahfaahin →",
-balance:"Itus Haraaga",balanceDesc:"Baro sida loo hubiyo haraaga akoonkaaga.",
-transfer:"Lacag Dirid",transferDesc:"Macluumaad ku saabsan dirista lacagta.",
-withdraw:"Lacag La Bixid",withdrawDesc:"Baro adeegga lacag la bixidda.",
-deposit:"Lacag La Dhigid",depositDesc:"Macluumaad ku saabsan lacag dhigashada.",
-buy:"Ku Iibso",buyDesc:"Baro adeegga wax ku iibsiga.",
-history:"Itus Dhaqdhaqaaq",historyDesc:"Macluumaad ku saabsan dhaqdhaqaaqa akoonka.",
-voucherDesc:"Baro adeegga E-Voucher.",manage:"Maareyn Guud",manageDesc:"Macluumaadka maamulka adeegyada.",
-exit:"Ka Bax",exitDesc:"Macluumaad ku saabsan ka bixidda adeegga.",
-noresults:"Wax adeeg ah lama helin.",simple:"Fudud oo habboon",
-transferTitle:"Lacag dirid demo",transferText:"Tijaabi muuqaalka foomka lacag dirista. Tani waa tusaale waxbarasho oo keliya, mana fulinayso lacag diris dhab ah.",
-formTitle:"Lacag Dirid",formSub:"Foom demo — lacag dhab ah ma dirayo.",
-phone:"Lambarka qaataha",amount:"Lacagta",demoButton:"Tijaabi Demo",
-warning:"Demo keliya: lacag dhab ah lama dirayo. Ha gelin PIN ama OTP.",
-why:"Maxaad ka helaysaa?",whyText:"Naqshad fudud oo adeegyada kuu habaynaysa.",
-secure:"Ammaan",secureDesc:"Badbaadada xogtaada mudnaan sii.",
-fast:"Degdeg",fastDesc:"Hel adeegyada si sahlan.",
-access:"La heli karo",accessDesc:"Luqado kala duwan.",
-mobile:"Mobile Friendly",mobileDesc:"Telefoon iyo computer.",
-footerText:"Boggan waa mashruuc demo waxbarasho oo madax-bannaan.",
-quick:"Xiriir Degdeg ah",rights:"Xuquuqdu way dhawran tahay.",
-disclaimer:"Ma aha website rasmi ah oo Telesom leedahay."
-},
-en:{
-home:"Home",services:"Services",about:"About",contact:"Contact",
-welcome:"Digital services platform",headline:"Simple services. Easier life.",
-intro:"Explore ZAAD service information in one simple, organized place.",
-explore:"Explore Services",send:"Send Money",
-ourservices:"Our Services",serviceintro:"Choose a service to learn more.",
-search:"Search services...",details:"Learn more →",
-balance:"Check Balance",balanceDesc:"Learn about checking your account balance.",
-transfer:"Send Money",transferDesc:"Information about sending money.",
-withdraw:"Cash Withdrawal",withdrawDesc:"Learn about the withdrawal service.",
-deposit:"Cash Deposit",depositDesc:"Information about depositing money.",
-buy:"Buy with ZAAD",buyDesc:"Learn about purchasing services.",
-history:"Transaction History",historyDesc:"Information about account activity.",
-voucherDesc:"Learn about E-Voucher.",manage:"General Management",manageDesc:"Service management information.",
-exit:"Exit",exitDesc:"Information about exiting the service.",
-noresults:"No services found.",simple:"Simple and convenient",
-transferTitle:"Send Money Demo",transferText:"Try the appearance of a money transfer form. This is an educational example only and does not make real transfers.",
-formTitle:"Send Money",formSub:"Demo form — no real transaction.",
-phone:"Recipient phone number",amount:"Amount",demoButton:"Try Demo",
-warning:"Demo only: no real money is sent. Never enter a PIN or OTP.",
-why:"Why use this page?",whyText:"A simple design that organizes service information.",
-secure:"Security",secureDesc:"Always protect your personal information.",
-fast:"Convenient",fastDesc:"Find service information easily.",
-access:"Accessible",accessDesc:"Multiple languages.",
-mobile:"Mobile Friendly",mobileDesc:"Works on phones and computers.",
-footerText:"This is an independent educational demo project.",
-quick:"Quick Links",rights:"All rights reserved.",
-disclaimer:"This is not an official Telesom website."
-},
-ar:{
-home:"الرئيسية",services:"الخدمات",about:"معلومات عنا",contact:"اتصل بنا",
-welcome:"منصة الخدمات الرقمية",headline:"خدمات سهلة. حياة أسهل.",
-intro:"تعرّف على معلومات خدمات زاد في مكان واحد.",
-explore:"استكشف الخدمات",send:"إرسال الأموال",
-ourservices:"خدماتنا",serviceintro:"اختر خدمة لمعرفة المزيد.",
-search:"ابحث عن خدمة...",details:"التفاصيل ←",
-balance:"معرفة الرصيد",balanceDesc:"تعرف على كيفية معرفة رصيد حسابك.",
-transfer:"إرسال الأموال",transferDesc:"معلومات حول إرسال الأموال.",
-withdraw:"سحب الأموال",withdrawDesc:"تعرف على خدمة السحب.",
-deposit:"إيداع الأموال",depositDesc:"معلومات حول إيداع الأموال.",
-buy:"الشراء",buyDesc:"تعرف على خدمة الشراء.",
-history:"سجل المعاملات",historyDesc:"معلومات حول نشاط الحساب.",
-voucherDesc:"تعرف على خدمة القسائم الإلكترونية.",
-manage:"الإدارة العامة",manageDesc:"معلومات إدارة الخدمات.",
-exit:"خروج",exitDesc:"معلومات حول الخروج من الخدمة.",
-noresults:"لم يتم العثور على خدمات.",simple:"بسيط ومريح",
-transferTitle:"تجربة إرسال الأموال",transferText:"جرّب شكل نموذج إرسال الأموال. هذا مثال تعليمي فقط ولا ينفذ أي تحويل حقيقي.",
-formTitle:"إرسال الأموال",formSub:"نموذج تجريبي — لا توجد معاملة حقيقية.",
-phone:"رقم هاتف المستلم",amount:"المبلغ",demoButton:"تجربة",
-warning:"للتجربة فقط: لا يتم إرسال أموال حقيقية. لا تدخل رقم PIN أو OTP.",
-why:"لماذا تستخدم هذه الصفحة؟",whyText:"تصميم بسيط ينظم معلومات الخدمات.",
-secure:"الأمان",secureDesc:"احرص دائماً على حماية معلوماتك.",
-fast:"سريع",fastDesc:"اعثر على معلومات الخدمات بسهولة.",
-access:"متاح",accessDesc:"لغات متعددة.",
-mobile:"متوافق مع الهاتف",mobileDesc:"يعمل على الهاتف والكمبيوتر.",
-footerText:"هذا مشروع تجريبي تعليمي مستقل.",
-quick:"روابط سريعة",rights:"جميع الحقوق محفوظة.",
-disclaimer:"هذا ليس موقعاً رسمياً لشركة تيليسوم."
-}
+const translations={
+en:{home:"Home",services:"Services",about:"About",contact:"Contact",welcome:"WELCOME TO TALLAN SERVICE",heroText:"Modern digital services in one place. Explore services, learn about ZAAD and discover convenient digital solutions.",explore:"Explore Services →",learn:"Learn More",ourServices:"Our ZAAD Services",choose:"Choose a service to get started.",balance:"Check Balance",balanceDesc:"Check your account balance.",send:"Send Money",sendDesc:"Send money to another number.",withdraw:"Withdraw Cash",withdrawDesc:"Withdraw money from your account.",deposit:"Deposit Money",depositDesc:"Deposit money into an account.",buy:"Pay for Services",buyDesc:"Explore payment services.",history:"Transactions",historyDesc:"View transaction information.",voucher:"E-Voucher",voucherDesc:"Explore voucher services.",manage:"Manage Account",manageDesc:"Account management information.",exit:"Exit Service",exitDesc:"Return to the homepage.",sendSubtitle:"Send Money Anywhere",recipient:"Recipient Number",amount:"Amount",sendDemo:"Send (Demo)",demoNotice:"✓ Demonstration only. No real money will be transferred.",secure:"Secure & Reliable",fast:"Fast Services",support:"Customer Support",coverage:"Wide Coverage",aboutTitle:"About TALLAN SERVICE",aboutHeading:"Digital Services Made Simple",aboutText:"TALLAN SERVICE is a demonstration website designed to make digital service information easy to explore.",why:"Why Choose Us?",whyText:"Clean design, easy navigation, responsive layout and multiple language options.",contactTitle:"Contact TALLAN SERVICE",contactText:"Thank you for visiting TALLAN SERVICE.",footerText:"Modern Digital Services.",settings:"Settings",appearance:"Appearance",language:"Language",save:"Save Settings",success:"Settings saved successfully!",noResults:"No matching services found.",invalid:"Enter a valid phone number and amount.",demoSuccess:"Demo complete. No real money was sent.",ok:"OK",searchPlaceholder:"Search services..."},
+so:{home:"Bogga Hore",services:"Adeegyada",about:"Nagu Saabsan",contact:"Xiriir",welcome:"KU SOO DHAWOOW TALLAN SERVICE",heroText:"Adeegyada digital-ka casriga ah hal meel. Sahami adeegyada ZAAD iyo xalalka digital-ka.",explore:"Sahami Adeegyada →",learn:"Wax Dheeraad ah",ourServices:"Adeegyada ZAAD",choose:"Dooro adeeg aad rabto.",balance:"Itus Haraaga",balanceDesc:"Eeg haraaga akoonkaaga.",send:"Lacag Dir",sendDesc:"Lacag u dir lambar kale.",withdraw:"Lacag La Bixid",withdrawDesc:"Lacag kala bax akoonkaaga.",deposit:"Lacag La Dhigid",depositDesc:"Lacag ku shub akoon.",buy:"Ku Iibso",buyDesc:"Sahami adeegyada lacag bixinta.",history:"Dhaqdhaqaaq",historyDesc:"Eeg xogta macaamillada.",voucher:"E-Voucher",voucherDesc:"Sahami adeegyada voucher-ka.",manage:"Maareynta Akoonka",manageDesc:"Macluumaadka maaraynta akoonka.",exit:"Ka Bax",exitDesc:"Ku noqo bogga hore.",sendSubtitle:"Lacag u Dir Meel Kasta",recipient:"Lambarka Qaataha",amount:"Lacagta",sendDemo:"Dir (Demo)",demoNotice:"✓ Tani waa demo. Lacag dhab ah lama dirayo.",secure:"Ammaan & Lagu Kalsoon Yahay",fast:"Adeeg Degdeg ah",support:"Taageerada Macaamiisha",coverage:"Adeeg Ballaaran",aboutTitle:"Ku Saabsan TALLAN SERVICE",aboutHeading:"Adeegyada Digital-ka oo Fudud",aboutText:"TALLAN SERVICE waa website demo ah oo loogu talagalay soo bandhigista adeegyada digital-ka.",why:"Maxaad noo dooranaysaa?",whyText:"Naqshad qurux badan, adeeg fudud iyo luuqado badan.",contactTitle:"La Xiriir TALLAN SERVICE",contactText:"Waad ku mahadsan tahay booqashadaada.",footerText:"Adeegyada Digital-ka Casriga ah.",settings:"Dejinta",appearance:"Muuqaalka",language:"Luqadda",save:"Kaydi Dejinta",success:"Dejinta waa la kaydiyey!",noResults:"Adeeg lama helin.",invalid:"Geli lambar iyo lacag sax ah.",demoSuccess:"Demo waa guulaystay! Lacag dhab ah lama dirin.",ok:"Hagaag",searchPlaceholder:"Raadi adeeg..."},
+ar:{home:"الرئيسية",services:"الخدمات",about:"من نحن",contact:"اتصل بنا",welcome:"مرحباً بك في TALLAN SERVICE",heroText:"خدمات رقمية حديثة في مكان واحد. اكتشف خدمات ZAAD والحلول الرقمية.",explore:"استكشف الخدمات →",learn:"اعرف المزيد",ourServices:"خدمات ZAAD",choose:"اختر خدمة للبدء.",balance:"فحص الرصيد",balanceDesc:"تحقق من رصيد حسابك.",send:"إرسال الأموال",sendDesc:"أرسل الأموال إلى رقم آخر.",withdraw:"سحب النقود",withdrawDesc:"اسحب الأموال من حسابك.",deposit:"إيداع الأموال",depositDesc:"أودع الأموال في الحساب.",buy:"الدفع مقابل الخدمات",buyDesc:"استكشف خدمات الدفع.",history:"المعاملات",historyDesc:"عرض معلومات المعاملات.",voucher:"قسيمة إلكترونية",voucherDesc:"استكشف خدمات القسائم.",manage:"إدارة الحساب",manageDesc:"معلومات إدارة الحساب.",exit:"خروج",exitDesc:"العودة إلى الصفحة الرئيسية.",sendSubtitle:"أرسل الأموال إلى أي مكان",recipient:"رقم المستلم",amount:"المبلغ",sendDemo:"إرسال (تجريبي)",demoNotice:"✓ عرض تجريبي فقط. لن يتم تحويل أموال حقيقية.",secure:"آمن وموثوق",fast:"خدمات سريعة",support:"دعم العملاء",coverage:"تغطية واسعة",aboutTitle:"حول TALLAN SERVICE",aboutHeading:"الخدمات الرقمية بسهولة",aboutText:"موقع تجريبي لاستكشاف الخدمات الرقمية.",why:"لماذا تختارنا؟",whyText:"تصميم واضح وتنقل سهل ودعم لغات متعددة.",contactTitle:"اتصل بـ TALLAN SERVICE",contactText:"شكراً لزيارتك.",footerText:"خدمات رقمية حديثة.",settings:"الإعدادات",appearance:"المظهر",language:"اللغة",save:"حفظ الإعدادات",success:"تم حفظ الإعدادات!",noResults:"لم يتم العثور على خدمات.",invalid:"أدخل رقم هاتف ومبلغاً صحيحاً.",demoSuccess:"نجح العرض التجريبي! لم يتم إرسال أموال حقيقية.",ok:"حسناً",searchPlaceholder:"ابحث عن الخدمات..."},
+fr:{home:"Accueil",services:"Services",about:"À propos",contact:"Contact",welcome:"BIENVENUE CHEZ TALLAN SERVICE",heroText:"Des services numériques modernes au même endroit. Découvrez les services ZAAD.",explore:"Explorer les services →",learn:"En savoir plus",ourServices:"Nos services ZAAD",choose:"Choisissez un service pour commencer.",balance:"Consulter le solde",balanceDesc:"Consultez le solde de votre compte.",send:"Envoyer de l'argent",sendDesc:"Envoyez de l'argent à un autre numéro.",withdraw:"Retirer de l'argent",withdrawDesc:"Retirez de l'argent de votre compte.",deposit:"Déposer de l'argent",depositDesc:"Déposez de l'argent sur un compte.",buy:"Payer des services",buyDesc:"Découvrez les services de paiement.",history:"Transactions",historyDesc:"Consultez les informations des transactions.",voucher:"Bon électronique",voucherDesc:"Découvrez les services de bons.",manage:"Gérer le compte",manageDesc:"Informations de gestion du compte.",exit:"Quitter",exitDesc:"Retour à la page d'accueil.",sendSubtitle:"Envoyer de l'argent partout",recipient:"Numéro du destinataire",amount:"Montant",sendDemo:"Envoyer (Démo)",demoNotice:"✓ Démonstration uniquement. Aucun argent réel ne sera transféré.",secure:"Sûr et fiable",fast:"Services rapides",support:"Service client",coverage:"Large couverture",aboutTitle:"À propos de TALLAN SERVICE",aboutHeading:"Les services numériques simplifiés",aboutText:"Un site de démonstration pour découvrir les services numériques.",why:"Pourquoi nous choisir ?",whyText:"Design clair, navigation facile et plusieurs langues.",contactTitle:"Contacter TALLAN SERVICE",contactText:"Merci de votre visite.",footerText:"Services numériques modernes.",settings:"Paramètres",appearance:"Apparence",language:"Langue",save:"Enregistrer",success:"Paramètres enregistrés !",noResults:"Aucun service trouvé.",invalid:"Entrez un numéro et un montant valides.",demoSuccess:"Démo réussie ! Aucun argent réel n'a été envoyé.",ok:"OK",searchPlaceholder:"Rechercher des services..."},
+sw:{home:"Nyumbani",services:"Huduma",about:"Kuhusu",contact:"Mawasiliano",welcome:"KARIBU TALLAN SERVICE",heroText:"Huduma za kisasa za kidijitali mahali pamoja. Gundua huduma za ZAAD.",explore:"Gundua Huduma →",learn:"Jifunze Zaidi",ourServices:"Huduma Zetu za ZAAD",choose:"Chagua huduma ya kuanza.",balance:"Angalia Salio",balanceDesc:"Angalia salio la akaunti yako.",send:"Tuma Pesa",sendDesc:"Tuma pesa kwa nambari nyingine.",withdraw:"Toa Pesa",withdrawDesc:"Toa pesa kutoka akaunti yako.",deposit:"Weka Pesa",depositDesc:"Weka pesa kwenye akaunti.",buy:"Lipa Huduma",buyDesc:"Gundua huduma za malipo.",history:"Miamala",historyDesc:"Angalia taarifa za miamala.",voucher:"Vocha ya Kielektroniki",voucherDesc:"Gundua huduma za vocha.",manage:"Simamia Akaunti",manageDesc:"Taarifa za usimamizi wa akaunti.",exit:"Toka",exitDesc:"Rudi kwenye ukurasa wa nyumbani.",sendSubtitle:"Tuma Pesa Popote",recipient:"Nambari ya Mpokeaji",amount:"Kiasi",sendDemo:"Tuma (Demo)",demoNotice:"✓ Hii ni demo. Hakuna pesa halisi itakayotumwa.",secure:"Salama na ya Kuaminika",fast:"Huduma za Haraka",support:"Huduma kwa Wateja",coverage:"Huduma Pana",aboutTitle:"Kuhusu TALLAN SERVICE",aboutHeading:"Huduma za Kidijitali Rahisi",aboutText:"Tovuti ya majaribio ya huduma za kidijitali.",why:"Kwa Nini Utuchague?",whyText:"Muundo safi, urambazaji rahisi na lugha nyingi.",contactTitle:"Wasiliana na TALLAN SERVICE",contactText:"Asante kwa kututembelea.",footerText:"Huduma za Kisasa za Kidijitali.",settings:"Mipangilio",appearance:"Mwonekano",language:"Lugha",save:"Hifadhi Mipangilio",success:"Mipangilio imehifadhiwa!",noResults:"Hakuna huduma iliyopatikana.",invalid:"Ingiza nambari na kiasi sahihi.",demoSuccess:"Demo imefanikiwa! Hakuna pesa halisi iliyotumwa.",ok:"Sawa",searchPlaceholder:"Tafuta huduma..."},
+am:{home:"መነሻ",services:"አገልግሎቶች",about:"ስለ እኛ",contact:"ያግኙን",welcome:"ወደ TALLAN SERVICE እንኳን በደህና መጡ",heroText:"ዘመናዊ ዲጂታል አገልግሎቶች በአንድ ቦታ።",explore:"አገልግሎቶችን ይመልከቱ →",learn:"ተጨማሪ ይወቁ",ourServices:"የZAAD አገልግሎቶች",choose:"ለመጀመር አገልግሎት ይምረጡ።",balance:"ቀሪ ሂሳብ",balanceDesc:"የሂሳብዎን ቀሪ ይመልከቱ።",send:"ገንዘብ ይላኩ",sendDesc:"ወደ ሌላ ቁጥር ገንዘብ ይላኩ።",withdraw:"ገንዘብ ያውጡ",withdrawDesc:"ከሂሳብዎ ገንዘብ ያውጡ።",deposit:"ገንዘብ ያስገቡ",depositDesc:"በሂሳብ ውስጥ ገንዘብ ያስገቡ።",buy:"ለአገልግሎቶች ይክፈሉ",buyDesc:"የክፍያ አገልግሎቶችን ይመልከቱ።",history:"ግብይቶች",historyDesc:"የግብይት መረጃን ይመልከቱ።",voucher:"ኢ-ቫውቸር",voucherDesc:"የቫውቸር አገልግሎቶችን ይመልከቱ።",manage:"ሂሳብ ያስተዳድሩ",manageDesc:"የሂሳብ አስተዳደር መረጃ።",exit:"ውጣ",exitDesc:"ወደ መነሻ ገጽ ይመለሱ።",sendSubtitle:"ገንዘብ ወደ ማንኛውም ቦታ ይላኩ",recipient:"የተቀባይ ቁጥር",amount:"መጠን",sendDemo:"ላክ (Demo)",demoNotice:"✓ ይህ ሙከራ ነው። እውነተኛ ገንዘብ አይላክም።",secure:"ደህንነቱ የተጠበቀ",fast:"ፈጣን አገልግሎት",support:"የደንበኛ ድጋፍ",coverage:"ሰፊ አገልግሎት",aboutTitle:"ስለ TALLAN SERVICE",aboutHeading:"ቀላል ዲጂታል አገልግሎቶች",aboutText:"ዲጂታል አገልግሎቶችን ለማሳየት የተዘጋጀ የሙከራ ድረገጽ።",why:"ለምን እኛን ይመርጣሉ?",whyText:"ግልጽ ንድፍ፣ ቀላል አጠቃቀም እና ብዙ ቋንቋዎች።",contactTitle:"TALLAN SERVICE ያግኙን",contactText:"ስለጎበኙን እናመሰግናለን።",footerText:"ዘመናዊ ዲጂታል አገልግሎቶች።",settings:"ቅንብሮች",appearance:"ገጽታ",language:"ቋንቋ",save:"ቅንብሮችን አስቀምጥ",success:"ቅንብሮች ተቀምጠዋል!",noResults:"ምንም አገልግሎት አልተገኘም።",invalid:"ትክክለኛ ቁጥርና መጠን ያስገቡ።",demoSuccess:"ሙከራው ተሳክቷል! እውነተኛ ገንዘብ አልተላከም።",ok:"እሺ",searchPlaceholder:"አገልግሎቶችን ፈልግ..."},
+tr:{home:"Ana Sayfa",services:"Hizmetler",about:"Hakkımızda",contact:"İletişim",welcome:"TALLAN SERVICE'E HOŞ GELDİNİZ",heroText:"Modern dijital hizmetler tek bir yerde. ZAAD hizmetlerini keşfedin.",explore:"Hizmetleri Keşfet →",learn:"Daha Fazla Bilgi",ourServices:"ZAAD Hizmetlerimiz",choose:"Başlamak için bir hizmet seçin.",balance:"Bakiyeyi Kontrol Et",balanceDesc:"Hesap bakiyenizi kontrol edin.",send:"Para Gönder",sendDesc:"Başka bir numaraya para gönderin.",withdraw:"Para Çek",withdrawDesc:"Hesabınızdan para çekin.",deposit:"Para Yatır",depositDesc:"Bir hesaba para yatırın.",buy:"Hizmetler İçin Öde",buyDesc:"Ödeme hizmetlerini keşfedin.",history:"İşlemler",historyDesc:"İşlem bilgilerini görüntüleyin.",voucher:"E-Voucher",voucherDesc:"Kupon hizmetlerini keşfedin.",manage:"Hesabı Yönet",manageDesc:"Hesap yönetimi bilgileri.",exit:"Çıkış",exitDesc:"Ana sayfaya dönün.",sendSubtitle:"Her Yere Para Gönder",recipient:"Alıcı Numarası",amount:"Tutar",sendDemo:"Gönder (Demo)",demoNotice:"✓ Bu bir demodur. Gerçek para gönderilmeyecektir.",secure:"Güvenli ve Güvenilir",fast:"Hızlı Hizmetler",support:"Müşteri Desteği",coverage:"Geniş Kapsama",aboutTitle:"TALLAN SERVICE Hakkında",aboutHeading:"Kolay Dijital Hizmetler",aboutText:"Dijital hizmetleri keşfetmek için hazırlanmış bir demo web sitesidir.",why:"Neden Bizi Seçmelisiniz?",whyText:"Temiz tasarım, kolay gezinme ve çoklu dil seçenekleri.",contactTitle:"TALLAN SERVICE İletişim",contactText:"Ziyaretiniz için teşekkür ederiz.",footerText:"Modern Dijital Hizmetler.",settings:"Ayarlar",appearance:"Görünüm",language:"Dil",save:"Ayarları Kaydet",success:"Ayarlar kaydedildi!",noResults:"Eşleşen hizmet bulunamadı.",invalid:"Geçerli bir numara ve tutar girin.",demoSuccess:"Demo başarılı! Gerçek para gönderilmedi.",ok:"Tamam",searchPlaceholder:"Hizmet ara..."},
+hi:{home:"होम",services:"सेवाएँ",about:"हमारे बारे में",contact:"संपर्क",welcome:"TALLAN SERVICE में आपका स्वागत है",heroText:"आधुनिक डिजिटल सेवाएँ एक ही जगह। ZAAD सेवाओं को जानें।",explore:"सेवाएँ देखें →",learn:"और जानें",ourServices:"हमारी ZAAD सेवाएँ",choose:"शुरू करने के लिए सेवा चुनें।",balance:"बैलेंस देखें",balanceDesc:"अपने खाते का बैलेंस देखें।",send:"पैसे भेजें",sendDesc:"दूसरे नंबर पर पैसे भेजें।",withdraw:"पैसे निकालें",withdrawDesc:"अपने खाते से पैसे निकालें।",deposit:"पैसे जमा करें",depositDesc:"खाते में पैसे जमा करें।",buy:"सेवाओं के लिए भुगतान",buyDesc:"भुगतान सेवाएँ देखें।",history:"लेनदेन",historyDesc:"लेनदेन की जानकारी देखें।",voucher:"ई-वाउचर",voucherDesc:"वाउचर सेवाएँ देखें।",manage:"खाता प्रबंधित करें",manageDesc:"खाता प्रबंधन की जानकारी।",exit:"बाहर जाएँ",exitDesc:"होम पेज पर वापस जाएँ।",sendSubtitle:"कहीं भी पैसे भेजें",recipient:"प्राप्तकर्ता नंबर",amount:"राशि",sendDemo:"भेजें (डेमो)",demoNotice:"✓ यह डेमो है। वास्तविक पैसे नहीं भेजे जाएंगे।",secure:"सुरक्षित और विश्वसनीय",fast:"तेज़ सेवाएँ",support:"ग्राहक सहायता",coverage:"व्यापक सेवा",aboutTitle:"TALLAN SERVICE के बारे में",aboutHeading:"आसान डिजिटल सेवाएँ",aboutText:"डिजिटल सेवाओं की जानकारी के लिए एक डेमो वेबसाइट।",why:"हमें क्यों चुनें?",whyText:"साफ़ डिज़ाइन, आसान उपयोग और कई भाषाएँ।",contactTitle:"TALLAN SERVICE से संपर्क करें",contactText:"हमारी वेबसाइट पर आने के लिए धन्यवाद।",footerText:"आधुनिक डिजिटल सेवाएँ।",settings:"सेटिंग्स",appearance:"दिखावट",language:"भाषा",save:"सेटिंग्स सहेजें",success:"सेटिंग्स सहेजी गईं!",noResults:"कोई सेवा नहीं मिली।",invalid:"सही नंबर और राशि दर्ज करें।",demoSuccess:"डेमो सफल! कोई वास्तविक पैसा नहीं भेजा गया।",ok:"ठीक है",searchPlaceholder:"सेवाएँ खोजें..."},
+ur:{home:"ہوم",services:"خدمات",about:"ہمارے بارے میں",contact:"رابطہ",welcome:"TALLAN SERVICE میں خوش آمدید",heroText:"جدید ڈیجیٹل خدمات ایک جگہ پر۔ ZAAD خدمات دریافت کریں۔",explore:"خدمات دیکھیں →",learn:"مزید جانیں",ourServices:"ہماری ZAAD خدمات",choose:"شروع کرنے کے لیے خدمت منتخب کریں۔",balance:"بیلنس چیک کریں",balanceDesc:"اپنے اکاؤنٹ کا بیلنس دیکھیں۔",send:"رقم بھیجیں",sendDesc:"دوسرے نمبر پر رقم بھیجیں۔",withdraw:"رقم نکالیں",withdrawDesc:"اپنے اکاؤنٹ سے رقم نکالیں۔",deposit:"رقم جمع کریں",depositDesc:"اکاؤنٹ میں رقم جمع کریں۔",buy:"خدمات کی ادائیگی",buyDesc:"ادائیگی کی خدمات دیکھیں۔",history:"لین دین",historyDesc:"لین دین کی معلومات دیکھیں۔",voucher:"ای واؤچر",voucherDesc:"واؤچر خدمات دریافت کریں۔",manage:"اکاؤنٹ کا انتظام",manageDesc:"اکاؤنٹ کے انتظام کی معلومات۔",exit:"باہر جائیں",exitDesc:"ہوم پیج پر واپس جائیں۔",sendSubtitle:"کہیں بھی رقم بھیجیں",recipient:"وصول کنندہ نمبر",amount:"رقم",sendDemo:"بھیجیں (ڈیمو)",demoNotice:"✓ یہ صرف ڈیمو ہے۔ حقیقی رقم منتقل نہیں ہوگی۔",secure:"محفوظ اور قابل اعتماد",fast:"تیز خدمات",support:"کسٹمر سپورٹ",coverage:"وسیع کوریج",aboutTitle:"TALLAN SERVICE کے بارے میں",aboutHeading:"آسان ڈیجیٹل خدمات",aboutText:"ڈیجیٹل خدمات کی معلومات کے لیے ایک ڈیمو ویب سائٹ۔",why:"ہمیں کیوں منتخب کریں؟",whyText:"خوبصورت ڈیزائن، آسان استعمال اور متعدد زبانیں۔",contactTitle:"TALLAN SERVICE سے رابطہ کریں",contactText:"ہماری ویب سائٹ پر آنے کا شکریہ۔",footerText:"جدید ڈیجیٹل خدمات۔",settings:"ترتیبات",appearance:"ظاہری شکل",language:"زبان",save:"ترتیبات محفوظ کریں",success:"ترتیبات محفوظ ہوگئیں!",noResults:"کوئی خدمت نہیں ملی۔",invalid:"درست نمبر اور رقم درج کریں۔",demoSuccess:"ڈیمو کامیاب! کوئی حقیقی رقم نہیں بھیجی گئی۔",ok:"ٹھیک ہے",searchPlaceholder:"خدمات تلاش کریں..."},
+zh:{home:"首页",services:"服务",about:"关于我们",contact:"联系我们",welcome:"欢迎来到 TALLAN SERVICE",heroText:"现代数字服务尽在一处。探索 ZAAD 服务和数字解决方案。",explore:"探索服务 →",learn:"了解更多",ourServices:"我们的 ZAAD 服务",choose:"选择一项服务开始。",balance:"查询余额",balanceDesc:"查询您的账户余额。",send:"转账",sendDesc:"向另一个号码转账。",withdraw:"取款",withdrawDesc:"从您的账户取款。",deposit:"存款",depositDesc:"向账户存入资金。",buy:"支付服务",buyDesc:"探索支付服务。",history:"交易记录",historyDesc:"查看交易信息。",voucher:"电子券",voucherDesc:"探索电子券服务。",manage:"管理账户",manageDesc:"账户管理信息。",exit:"退出服务",exitDesc:"返回首页。",sendSubtitle:"随时随地转账",recipient:"收款人号码",amount:"金额",sendDemo:"发送（演示）",demoNotice:"✓ 这是演示，不会转移真实资金。",secure:"安全可靠",fast:"快速服务",support:"客户支持",coverage:"广泛覆盖",aboutTitle:"关于 TALLAN SERVICE",aboutHeading:"让数字服务更简单",aboutText:"一个用于展示数字服务的演示网站。",why:"为什么选择我们？",whyText:"简洁设计、轻松导航和多语言支持。",contactTitle:"联系 TALLAN SERVICE",contactText:"感谢您的访问。",footerText:"现代数字服务。",settings:"设置",appearance:"外观",language:"语言",save:"保存设置",success:"设置已保存！",noResults:"未找到相关服务。",invalid:"请输入有效的号码和金额。",demoSuccess:"演示成功！没有发送真实资金。",ok:"确定",searchPlaceholder:"搜索服务..."}
 };
-
-function setLanguage(lang){
- const t=translations[lang];
- document.documentElement.lang=lang;
- document.documentElement.dir=lang==="ar"?"rtl":"ltr";
- document.querySelectorAll("[data-i]").forEach(el=>{
-   const key=el.dataset.i;
-   if(t[key]) el.textContent=t[key];
- });
- document.querySelectorAll("[data-i-placeholder]").forEach(el=>{
-   const key=el.dataset.iPlaceholder;
-   if(t[key]) el.placeholder=t[key];
- });
-}
-document.getElementById("language").addEventListener("change",e=>setLanguage(e.target.value));
-  // Activate the selected language when the page opens
-const languageSelect = document.getElementById("language");
-
-languageSelect.addEventListener("change", function () {
-    setLanguage(this.value);
-});
-
-setLanguage(languageSelect.value);
-
-document.getElementById("search").addEventListener("input",function(){
- const q=this.value.toLowerCase().trim();
- let count=0;
- document.querySelectorAll(".service").forEach(card=>{
-   const match=card.dataset.name.toLowerCase().includes(q) ||
-     card.textContent.toLowerCase().includes(q);
-   card.style.display=match?"block":"none";
-   if(match) count++;
- });
- document.getElementById("empty").style.display=count?"none":"block";
-});
-
-function showInfo(key){
- const messages={
- balance:"Itus Haraaga — adeeggan wuxuu ku saabsan yahay hubinta haraaga akoonka. Faahfaahinta rasmiga ah ka hubi Telesom.",
- withdraw:"Lacag La Bixid — adeeggan wuxuu ku saabsan yahay lacag bixidda. La xiriir adeeg-bixiyaha rasmiga ah.",
- deposit:"Lacag La Dhigid — adeeggan wuxuu ku saabsan yahay lacag dhigashada.",
- buy:"Ku Iibso — adeeggan wuxuu ku saabsan yahay wax ku iibsiga.",
- history:"Itus Dhaqdhaqaaq — adeeggan wuxuu ku saabsan yahay taariikhda dhaqdhaqaaqa akoonka.",
- voucher:"E-Voucher — adeegga voucher-ka elektaroonigga ah.",
- manage:"Maareyn Guud — macluumaadka maamulka adeegyada.",
- exit:"Ka Bax — macluumaadka ka bixidda adeegga."
- };
- alert(messages[key] || "Macluumaad dheeraad ah.");
-}
-function goTransfer(){
- document.getElementById("transfer").scrollIntoView({behavior:"smooth"});
-}
-document.getElementById("transferForm").addEventListener("submit",function(e){
- e.preventDefault();
- const phone=document.getElementById("phone").value.trim();
- const amount=document.getElementById("amount").value;
- const toast=document.getElementById("toast");
- if(!phone || Number(amount)<=0){
-   toast.style.display="block";
-   toast.textContent="Fadlan geli xog sax ah.";
-   return;
- }
- toast.style.display="block";
- toast.textContent="Demo waa la tijaabiyey. Lacag dhab ah lama dirin.";
- this.reset();
-});
+let lang=localStorage.getItem("tallanLanguage")||"en";
+let theme=localStorage.getItem("tallanTheme")||"light";
+const $=id=>document.getElementById(id);
+function toast(msg){$("toast").textContent=msg;$("toast").classList.add("show");clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>$("toast").classList.remove("show"),2800)}
+function setLanguage(code){if(!translations[code])return;lang=code;const d=translations[code];document.documentElement.lang=code;document.documentElement.dir=["ar","ur"].includes(code)?"rtl":"ltr";document.querySelectorAll("[data-t]").forEach(el=>{const k=el.dataset.t;if(d[k])el.textContent=d[k]});$("languageSelect").value=code;$("empty").textContent=d.noResults;localStorage.setItem("tallanLanguage",code)}
+function setTheme(value){theme=value;document.documentElement.dataset.theme=value;$("lightMode").classList.toggle("active",value==="light");$("darkMode").classList.toggle("active",value==="dark");localStorage.setItem("tallanTheme",value)}
+function show(id){$(id).classList.add("show")}function hide(id){$(id).classList.remove("show")}
+$("settingsBtn").onclick=()=>show("settingsModal");$("closeSettings").onclick=()=>hide("settingsModal");$("lightMode").onclick=()=>setTheme("light");$("darkMode").onclick=()=>setTheme("dark");$("languageSelect").onchange=e=>setLanguage(e.target.value);$("saveSettings").onclick=()=>{setLanguage($("languageSelect").value);hide("settingsModal");toast(translations[lang].success)};
+$("menuBtn").onclick=()=>$("navLinks").classList.toggle("open");document.querySelectorAll(".nav-links a").forEach(a=>a.onclick=()=>$("navLinks").classList.remove("open"));
+$("searchBtn").onclick=()=>{let input=$("serviceSearch");if(!input){input=document.createElement("input");input.id="serviceSearch";input.type="search";input.placeholder=translations[lang].searchPlaceholder;input.setAttribute("aria-label","Search services");input.style.cssText="position:fixed;z-index:40;right:4%;top:85px;width:min(320px,90%);padding:13px;border:2px solid #078b52;border-radius:12px;background:var(--card);color:var(--text);box-shadow:0 8px 25px #0002";document.body.append(input);input.oninput=()=>{let count=0;document.querySelectorAll(".service").forEach(card=>{let match=(card.innerText+" "+card.dataset.search).toLowerCase().includes(input.value.toLowerCase());card.style.display=match?"":"none";if(match)count++});$("empty").style.display=count?"none":"block"};input.onkeydown=e=>{if(e.key==="Escape"){input.remove();document.querySelectorAll(".service").forEach(c=>c.style.display="");$("empty").style.display="none"}}}input.focus()};
+document.querySelectorAll(".service").forEach(card=>card.onclick=()=>{let d=translations[lang],key=card.dataset.key;$("serviceTitle").textContent=d[key];$("serviceDescription").textContent=d[key+"Desc"];if(key==="send"){ $("sendPanel").scrollIntoView({behavior:"smooth"});$("recipient").focus({preventScroll:true});return}show("serviceModal")});
+$("closeService").onclick=()=>$("serviceModal").classList.remove("show");$("serviceOK").onclick=()=>$("serviceModal").classList.remove("show");
+$("sendForm").onsubmit=e=>{e.preventDefault();let phone=$("recipient").value.trim(),amount=Number($("amount").value);if(!/^[0-9+\-\s]{7,15}$/.test(phone)||!Number.isFinite(amount)||amount<=0){toast(translations[lang].invalid);return}toast(translations[lang].demoSuccess);$("sendForm").reset()};
+document.querySelectorAll(".modal").forEach(m=>m.addEventListener("click",e=>{if(e.target===m)m.classList.remove("show")}));
+setTheme(theme);setLanguage(lang);
 </script>
 </body>
-</html>
+                                                                                                                                                                           </html>
