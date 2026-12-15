@@ -13,6 +13,63 @@
 {"@context":"https://schema.org","@type":"WebSite","name":"TALLAN SERVICE","alternateName":"TALLAN","url":"https://amintallan40-a11y.github.io/Tallan-service/"}
 </script>
 <style>
+  <!-- MY BALANCE -->
+<div class="balance-card">
+
+  <div class="balance-top">
+    <div>
+      <h3>My ZAAD Balance</h3>
+      <p class="balance-label">Available Balance</p>
+    </div>
+    <span style="font-size:30px">💳</span>
+  </div>
+
+  <div class="balance-amount" id="balanceAmount">
+    $940.074
+  </div>
+
+  <div class="balance-actions">
+    <button id="toggleBalance">👁 Hide Balance</button>
+    <button onclick="toast('Demo account information')">
+      Account Info
+    </button>
+  </div>
+
+  <p class="balance-label" style="margin-top:15px">
+    TALLAN SERVICE • Demo Account
+  </p>
+</div>
+
+<!-- RECENT TRANSACTIONS -->
+<div class="transaction-card">
+
+  <h3>Recent Transactions</h3>
+
+  <div class="transaction-row">
+    <div>
+      <strong>Money Received</strong><br>
+      <small>Sample transaction</small>
+    </div>
+    <span class="money-in">+$50.000</span>
+  </div>
+
+  <div class="transaction-row">
+    <div>
+      <strong>Payment</strong><br>
+      <small>Sample transaction</small>
+    </div>
+    <span class="money-out">-$10.000</span>
+  </div>
+
+  <div class="transaction-row">
+    <div>
+      <strong>Money Received</strong><br>
+      <small>Sample transaction</small>
+    </div>
+    <span class="money-in">+$100.000</span>
+  </div>
+
+</div>
 :root{--green:#078b52;--deep:#075b39;--bg:#f4f8f5;--card:#fff;--text:#17251e;--muted:#718078;--line:#e2ebe5;--shadow:0 12px 35px rgba(0,60,35,.07)}
 [data-theme=dark]{--bg:#101b16;--card:#192820;--text:#f0f7f2;--muted:#a2b2a8;--line:#2a3c31;--shadow:0 12px 35px rgba(0,0,0,.2)}
 *{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{font-family:Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;transition:.2s}button,input,select{font:inherit}button{cursor:pointer}a{text-decoration:none;color:inherit}.container{width:min(1160px,92%);margin:auto}
@@ -87,6 +144,20 @@ document.querySelectorAll(".service").forEach(card=>card.onclick=()=>{let d=tran
 $("closeService").onclick=()=>$("serviceModal").classList.remove("show");$("serviceOK").onclick=()=>$("serviceModal").classList.remove("show");
 $("sendForm").onsubmit=e=>{e.preventDefault();let phone=$("recipient").value.trim(),amount=Number($("amount").value);if(!/^[0-9+\-\s]{7,15}$/.test(phone)||!Number.isFinite(amount)||amount<=0){toast(translations[lang].invalid);return}toast(translations[lang].demoSuccess);$("sendForm").reset()};
 document.querySelectorAll(".modal").forEach(m=>m.addEventListener("click",e=>{if(e.target===m)m.classList.remove("show")}));
+  // SHOW AND HIDE BALANCE
+let balanceVisible = true;
+
+$("toggleBalance").onclick = function(){
+
+    balanceVisible = !balanceVisible;
+
+    $("balanceAmount").textContent =
+        balanceVisible ? "$940.074" : "••••••••";
+
+    $("toggleBalance").textContent =
+        balanceVisible ? "👁 Hide Balance" : "👁 Show Balance";
+
+};
 setTheme(theme);setLanguage(lang);
 </script>
 </body>
