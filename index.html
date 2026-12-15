@@ -144,20 +144,6 @@ document.querySelectorAll(".service").forEach(card=>card.onclick=()=>{let d=tran
 $("closeService").onclick=()=>$("serviceModal").classList.remove("show");$("serviceOK").onclick=()=>$("serviceModal").classList.remove("show");
 $("sendForm").onsubmit=e=>{e.preventDefault();let phone=$("recipient").value.trim(),amount=Number($("amount").value);if(!/^[0-9+\-\s]{7,15}$/.test(phone)||!Number.isFinite(amount)||amount<=0){toast(translations[lang].invalid);return}toast(translations[lang].demoSuccess);$("sendForm").reset()};
 document.querySelectorAll(".modal").forEach(m=>m.addEventListener("click",e=>{if(e.target===m)m.classList.remove("show")}));
-  // SHOW AND HIDE BALANCE
-let balanceVisible = true;
-
-$("toggleBalance").onclick = function(){
-
-    balanceVisible = !balanceVisible;
-
-    $("balanceAmount").textContent =
-        balanceVisible ? "$940.074" : "••••••••";
-
-    $("toggleBalance").textContent =
-        balanceVisible ? "👁 Hide Balance" : "👁 Show Balance";
-
-};
 setTheme(theme);setLanguage(lang);
 </script>
 </body>
